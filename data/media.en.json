@@ -1,0 +1,115 @@
+{
+  "images": {
+    "fountain": {
+      "path": "site/assets/fountain.jpg",
+      "date": "2026-07-28",
+      "credit": "USGS / K. Mulliken · Public domain",
+      "caption": "The north vent fountains lava during episode 52. The photograph shows the lava fountain and flows; it is not used to measure fountain height.",
+      "url": "https://www.usgs.gov/media/images/july-28-2026-north-vent-lava-fountain-during-episode-52-kilauea-summit"
+    },
+    "moon": {
+      "path": "site/assets/moon.jpg",
+      "date": "2026-07-28",
+      "credit": "USGS / D. Downs · Public domain",
+      "caption": "The episode 52 eruption and a full moon light up the night sky.",
+      "url": "https://www.usgs.gov/media/images/july-28-2026-kilauea-summit-eruption-episode-52-and-full-moon"
+    },
+    "youngmap": {
+      "path": "site/assets/youngmap.png",
+      "date": "Production date not given",
+      "credit": "USGS / HVO · Public domain",
+      "caption": "Red marks lava erupted on the Island of Hawaiʻi over roughly the past 1,000 years, including lava from other volcanoes. About 90% of Kīlauea’s surface in the southeastern part of the island is covered by lava from this period.",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/geology-and-history-kilauea"
+    },
+    "footprints": {
+      "path": "site/assets/footprints.jpg",
+      "date": "Photograph date not given",
+      "credit": "USGS / HVO · Public domain",
+      "caption": "Hawaiian footprints preserved in volcanic ash are associated with events around 1790. The people who left them have not been identified; not all can be assumed to have been warriors who died in the eruption.",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/geology-and-history-kilauea"
+    },
+    "lavastream": {
+      "path": "site/assets/lavastream.jpg",
+      "date": "2008-02-28",
+      "credit": "USGS / HVO · Public domain",
+      "caption": "A lava flow from Puʻu ʻŌʻō crosses the forest at Royal Gardens. The flow visible here is about 3 meters wide.",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/geology-and-history-kilauea"
+    },
+    "blast1924": {
+      "path": "site/assets/blast1924.jpg",
+      "date": "1924-05-18 11:15",
+      "credit": "K. Maehara / USGS · Public domain",
+      "caption": "An eruption column rises from an explosion at Halemaʻumaʻu. Collapse caused most of the crater’s enlargement; material ejected by explosions accounted for only a small part of the increase in volume.",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/geology-and-history-kilauea"
+    },
+    "iki": {
+      "path": "site/assets/iki.jpg",
+      "date": "2019; conflicting records for the exact date",
+      "credit": "NPS / J. Wei · Public domain",
+      "caption": "The solidified lava lake in Kīlauea Iki. Lava that was molten here in 1959 now forms a surface where fractures, vegetation and crater walls can be observed.",
+      "url": "https://www.nps.gov/havo/planyourvisit/hike_day_kilaueaiki.htm"
+    },
+    "tube": {
+      "path": "site/assets/tube.jpg",
+      "date": "2008-05-20",
+      "credit": "NPS / D. Boyle · Public domain",
+      "caption": "Inside the Nāhuku lava tube. Artificial lighting gives the scene its warm glow; no lava is flowing inside the tube.",
+      "url": "https://www.nps.gov/havo/planyourvisit/day-hike-nahuku.htm"
+    },
+    "collapse2018": {
+      "path": "site/assets/collapse2018.jpg",
+      "date": "Left: 2008-11-28; right: 2018-08-01",
+      "credit": "USGS / HVO · Public domain",
+      "caption": "Views of the summit before and after collapse, looking in approximately the same direction. The camera positions do not coincide exactly. The photographs compare landscape changes and are not used for precise geometric measurements.",
+      "url": "https://www.usgs.gov/media/images/then-and-now-views-kilaueas-summit-pre-and-post-2018"
+    },
+    "waterlake": {
+      "path": "site/assets/waterlake.png",
+      "date": "2020-02-28; date shown within the image",
+      "credit": "USGS / HVO · Public domain",
+      "caption": "The warm water lake in Halemaʻumaʻu. The image shows water, not lava. Newly erupted lava rapidly removed the lake on the evening of 2020-12-20.",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/2019-2020-summit-water-kilauea"
+    },
+    "current-crater": {
+      "path": "site/assets/current-crater.jpg",
+      "date": "2026-10-01, morning HST",
+      "credit": "USGS / D. Downs · Public domain",
+      "caption": "The northern crater floor and vent complex in Halemaʻumaʻu. Rough black ʻaʻā and smoother gray pāhoehoe flow fields trace recent lava-flow paths.",
+      "url": "https://www.usgs.gov/media/images/october-1-2026-view-crater-floor-and-vent-complex-kilauea-summit"
+    },
+    "current-vents": {
+      "path": "site/assets/current-vents.jpg",
+      "date": "2026-10-01, morning HST",
+      "credit": "USGS / D. Downs · Public domain",
+      "caption": "An aerial view of the north, south and west vents, which still glow. The photograph date is identified separately from the October 3 activity snapshot.",
+      "url": "https://www.usgs.gov/media/images/october-1-2026-view-north-south-and-west-vents-summit-kilauea"
+    },
+    "cover": {
+      "path": "site/assets/fountain.jpg",
+      "date": "2026-07-28",
+      "credit": "USGS / K. Mulliken · Public domain",
+      "caption": "The north vent fountains lava during episode 52. The photograph shows the lava fountain and flows; it is not used to measure fountain height.",
+      "url": "https://www.usgs.gov/media/images/july-28-2026-north-vent-lava-fountain-during-episode-52-kilauea-summit"
+    },
+    "moon-cover": {
+      "path": "site/assets/moon.jpg",
+      "date": "2026-07-28",
+      "credit": "USGS / D. Downs · Public domain",
+      "caption": "The episode 52 eruption and a full moon light up the night sky.",
+      "url": "https://www.usgs.gov/media/images/july-28-2026-kilauea-summit-eruption-episode-52-and-full-moon"
+    }
+  },
+  "videos": [
+    {
+      "id": "video54",
+      "page_url": "https://www.usgs.gov/media/videos/august-25-2026-timelapse-video-kilauea-episode-54-lava-fountaining-b1cam",
+      "date": "2026-08-25",
+      "duration_seconds": 45,
+      "credit": "USGS webcam video, B1cam on south rim; public domain",
+      "caption_zh": "2026-8-25, episode 54: about 9 hours of lava fountaining compressed into 45 seconds, showing the onset, expanding lava flows and the end of fountaining.",
+      "playback_url": "https://usgs-ocapsv2-public-output-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-08-26-12h30m26s-B1cam20260825M.avi--converted/MP4/vlc-record-2026-08-26-12h30m26s-B1cam20260825M.avi--converted.mp4",
+      "original_url": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-08-26-12h30m26s-B1cam20260825M.avi--converted.mp4",
+      "notes": "PreferremotevideoHTMLcontrols+poster+officialpagelink. Neverclaim45secondsasreal-eruptionduration. FiletimestampAug26isanencodingdate, actualeruptionAug25."
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+Kīlauea: A Volcano That Keeps Rewriting Itself
+From its birth beneath the sea to lava-built landscapes and summit collapse, a closer look at the land still taking shape on Hawaiʻi’s Big Island.
+October 3, 2026 · Hawaiʻi time
+
+At Kīlauea, lava can be thrown high into the air in a process called lava fountaining. The fountains can fall silent within hours. A lava lake can disappear in days, and the summit can sink hundreds of meters in a single summer. Set these changes against the long history of mountain-building, and their connections come into view: the mantle keeps supplying magma, pathways within the mountain keep changing, new lava covers old ground, and the support beneath the surface can be drawn away.
+
+01 One Mountain, Three Clocks
+
+Kīlauea occupies the southeastern part of Hawaiʻi’s Big Island and is in the main shield-building stage of its life. Its profile is broad and gentle, yet many visitors first encounter an enormous depression. These two forms belong to the same story: the volcano’s overall shape comes from successive sheets of lava, while its summit caldera records subsidence as the magma storage system beneath it lost support.[1]
+
+To understand it, we need to follow three timescales at once. Hundreds of thousands of years explain how it grew from the seafloor into a volcano. Hundreds to thousands of years explain shifts in its style of eruption. Hours to months explain how a single eruption starts, pauses, changes outlets, and can even set the whole mountain in motion. Treating a brief pause as the end of its life, or one spectacular fountain as its entire history, obscures the processes that matter most.
+
+Drawing on submarine samples and drill cores, the USGS estimates that Kīlauea’s earliest alkaline basalt erupted about 210,000–280,000 years ago, and that its shield-building stage began about 155,000 years ago. These estimates can change as samples and dating methods improve; they are not the ages of the particular patches of exposed ground we see today.[1]
+
+In fact, lava flows from the past 1,000 years cover about 90% of the surface. The very youth of the ground makes the volcano’s early history harder to read directly. Geologists must seek older lava in cliffs, submarine rocks, drill cores, and ash layers. An unbroken black expanse may conceal hundreds of eruptions and long intervals of quiet.[1]
+
+02 The Island Chain Begins in the Mantle
+
+The direction of the Hawaiian island chain offers the first clue to how it formed. The Pacific Plate moves northwest over a heat-supplying hotspot that moves more slowly relative to the plate. New volcanoes grow above the hotspot; the plate carries older ones away. Look northwest along the chain, and the islands are generally older and more deeply eroded. The Big Island remains close to the active region of magma supply.[2]
+
+The hotspot is usually explained by rising, unusually hot mantle material. The mantle here consists mainly of solid rock; as the material rises and pressure falls, some of it can melt. This partial melting produces magma, which gathers, rises, and enters storage and transport systems within the crust. The hotspot’s deep structure and extent remain subjects of research. A schematic cross-section is not a photograph of underground pipes.[2][19]
+
+Kīlauea erupts mainly basalt. Relatively low silica content, high temperature, and low viscosity allow its lava to spread readily. Repeated flows cool and pile up, gradually building a broad, gently sloping shield. The NPS gives a typical temperature of about 1,150°C for erupted lava, though temperatures vary between eruptions and along a flow.[3]
+
+The Big Island’s five principal volcanoes grew at different times within the same hotspot region, with their edifices partly overlapping. Although Kīlauea grew against Mauna Loa’s eastern side, it has its own summit, rift zones, and magma storage system. Understanding its activity requires tracing the pressure, gases, and pathways within that system, rather than simply looking toward the highest nearby mountain.[1][2][4]
+
+Eventually, the moving plate will carry Kīlauea away from the region of abundant magma supply, and its main building stage will end. That is a distant transition in the volcano’s life. The shifts between summit and rift activity over recent decades occur within a still-active building stage; they do not, by themselves, mean that the volcano is growing old.
+
+03 How Magma Changes Course Underground
+
+Kīlauea’s large summit caldera is also called Kaluapele; Halemaʻumaʻu is the area within it that has long been active. Two principal rift zones extend outward from the summit: the East Rift Zone and the Southwest Rift Zone. Magma can erupt at the summit, or advance sideways through underground fractures and reach the surface far away on the flanks.[4]
+
+Monitoring data support the presence of several magma storage regions. In its 2024 explanation, HVO distinguished a shallow reservoir about 1–2 kilometers beneath Halemaʻumaʻu from a larger storage region about 3–5 kilometers deep beneath the southern part of the summit. The latter also feeds the main rift zones. These regions are connected, but they do not respond in unison every time. Their precise shapes, connections, and depths still depend on model-based inference.[5]
+
+Magma storage regions contain liquid melt, crystal-rich partially molten material, and surrounding rock that is cooler and more brittle. When more magma enters than leaves, pressure generally rises and the ground may swell. When magma intrudes along a rift or erupts, pressure may fall and the surface contract. Only some underground intrusions ultimately produce an eruption at the surface.[5]
+
+The south flank is part of this changing system, too. The immense volcanic edifice moves slowly toward the sea, and repeated fault slip has formed the cliffs around Hilina. Magma intrusions push the rift zones apart, while flank movement alters fractures and stress. Both magma and the mountain itself shape the volcano’s activity.[6]
+
+Scientists infer underground processes from earthquake locations, ground deformation, gases, and rock chemistry. In the interactive cross-section in Chapter 08, the reservoirs and arrows show connections inferred from these observations. They are not cavities drawn to scale, nor do they imply that every part of a pathway is always open.
+
+04 History Beneath the New Lava
+
+Modern photographs make Kīlauea look like a volcano whose chief expression is flowing lava. The longer geological record reveals that, over roughly the past 2,500 years, it has alternated between periods dominated by fragmental volcanic deposits and periods dominated by lava flows. A “period” can last centuries; it does not mean that explosions or lava eruptions occurred every day.[1]
+
+About 2,200 years ago, the earlier Powers caldera formed, followed by an explosive-dominated period lasting roughly 1,200 years. One powerful eruption around 850–950 CE hurled rocks weighing about 4.4 kilograms at least 5 kilometers away. The fluidity of basalt does not erase that record.[1]
+
+After about 1000 CE, large volumes of lava erupted again, filling the old caldera and building the Observatory shield. The ʻAilāʻau eruption, which began sometime after about 1400, lasted roughly 60 years. Its lava spread from near the summit across a vast area north of the East Rift Zone. The full effusive period, spanning approximately 1000–1500 CE, was much longer than this single eruption.[1]
+
+The present summit caldera formed through collapse around 1470–1510 CE and has since been repeatedly filled and lowered. Around 1500–1800, Kīlauea entered another long period dominated by explosive activity. Since the early nineteenth century, lava flows have again predominated overall, with explosions and collapse still occurring among them.[1]
+
+The USGS’s classic explanation emphasizes changes in magma supply: as lava accumulates in large quantities, the crater fills upward; when the magma storage system loses enough support, the summit subsides. If a deep crater allows external water to approach magma, the conditions for explosions may change. A 2024 study of crystal-hosted inclusions also found that greater amounts of carbon-dioxide-rich fluid in magma from ancient explosive periods may have increased buoyancy, ascent speed, and eruptive energy. Magma supply, groundwater, gases, and the shape of the pathways all need to be considered together.[1][7]
+
+On August 1, 1823, William Ellis reached the summit with Hawaiian guides and left the first contemporary Western written account of its activity. Centuries of Native Hawaiian observation and oral knowledge preceded it. In 1911–1912, the field residence of Perrett and Jaggar, and the establishment of HVO, gradually turned occasional travelers’ accounts into sustained observation. Modern written records are concentrated in a lava-dominated period, which can also lead later readers to underestimate the earlier explosive history.[29]
+
+05 1790: Footprints in Wet Ash
+
+Southwest of Kīlauea’s summit, wet volcanic ash preserved the footprints of people who walked across it. Stratigraphic studies link the main footprint layer to wet ash deposited early in the 1790 eruption sequence. Measurements of foot length suggest that many prints may have been left by women and children. The footprints alone cannot tell us exactly who these people were or what happened to them afterward.[8]
+
+During the series of eruptions in 1790, hot, ash-rich pyroclastic surges swept across the western side of the summit, reaching at least about 3.5 kilometers away. Many people died, including a party associated with Keōua. Fatality estimates come from historical accounts and geological reconstruction and remain highly uncertain. What is clear is that this disaster involved more than slowly advancing lava.[1][8]
+
+Yet the presence of ash and a deep crater is not enough to establish that groundwater steam drove the eruption. In a dedicated 2021 article, the USGS noted that decisive evidence was still lacking for the explanation in which heated groundwater turned to steam and powered the explosions. Pressure buildup from magmatic gases after a temporary blockage of the conduit is another possibility that needs consideration. Even the familiar premise that the summit collapsed in 1790 cannot be treated as established.[8]
+
+Footprints, ash layers, oral memory, and later observations each preserve part of the story. Hawaiian traditions about Pele and Hiʻiaka also hold knowledge of the creation of land and changes at the summit. Research suggests that some episodes may echo the long fifteenth-century eruption and the subsequent formation of the caldera. Oral traditions can be read alongside geological evidence while retaining both their cultural meaning and the uncertainties surrounding dates and causes.[1][4][31]
+
+In 1924, after the Halemaʻumaʻu lava lake drained and magma migrated into the East Rift Zone, the crater continued to collapse. More than 50 explosions occurred over about two and a half weeks in May. The principal official explanation is that groundwater met hot rock and generated steam; falling rocks briefly blocked the conduit, then were expelled as pressure rose. But the great pit formed mainly through collapse: the estimated volume of ejected material was only about 0.4% of the crater’s enlargement. Ground subsidence and the explosive ejection of rocks occurred together, but they must not be counted as the same process.[9]
+
+06 1959: This Black Ground Was Once Liquid
+
+Walk into Kīlauea Iki today, and the broad black ground underfoot is the solidified lava lake left by the 1959 eruption. Between November 14 and December 20 that year, high fountains repeatedly fed lava into the crater. The location of the vent beside the Puʻupuaʻi cinder cone connects the still landscape to the movement that created it.[10][11]
+
+The lava lake cooled from the outside inward: even after a hard crust formed at the surface, melt remained at depth. Using cooling rates measured in successive drill holes, scientists estimated that it had fully solidified by the mid-1990s, though heat remained inside. Rainwater seeps into fractures, meets hot rock, and vaporizes, producing steam at the surface. This is a solidified body of rock still losing heat. Steam alone does not indicate a new eruption.[11][30]
+
+The 1959 eruption also offered an important opportunity to study magma storage, magma composition, and cooling. A 2024 study compared crystal-hosted inclusions from Kīlauea Iki in 1959, Kapoho in 1960, and the East Rift Zone in 2018 with samples from ancient explosive periods. It found that shallow magma storage had persisted for centuries, while deeper storage locations and volatile conditions had changed.[7][10]
+
+At the end of the 1959 eruption, large amounts of magma remained in the summit reservoir. In January 1960, an eruption began at Kapoho on the lower East Rift Zone. The summit subsequently subsided, Halemaʻumaʻu collapsed again, and lava covered the village of Kapoho. From 1969 to 1974, Maunaulu evolved from fissure fountains into sustained overflowing activity, accumulating about 350 million cubic meters of lava. It built a lava shield about 121 meters above the old ground surface and filled nearby older craters. A change in outlet rewrites an entire landscape.[12]
+
+07 Thirty-Five Years of Changing Outlets
+
+The Puʻu ʻŌʻō eruption began on January 3, 1983, and continued along the East Rift Zone until 2018. Its lava discharge was nearly continuous, yet its surface expression never stayed the same. Early intermittent high fountains built a steep cinder cone. In 1986, activity shifted about 3 kilometers away to Kupaianaha, where sustained overflow became more prominent and built a low lava shield.[13]
+
+The vents later returned to the area around Puʻu ʻŌʻō. Lava tubes carried heat and lava farther afield. After the surface of a flow crusts over, lava can keep moving inside, creating an insulated pathway. When transport stops, the hollow passage left behind is a lava tube. Nāhuku offers an entrance into this kind of landform, but it is about 500 years old; it is not a remnant of the eruption that began in 1983.[13][14]
+
+Long-lived effusion made land-building a continuous, everyday process, while exposing low-elevation communities to persistent risk. In 1990, lava delivered through tubes covered parts of Kalapana. Across its full duration, the Puʻu ʻŌʻō eruption produced about 4.4 cubic kilometers of lava, covered 144 square kilometers of ground, and added about 177 hectares of new land. These are totals for 1983–2018, not figures for the 2018 lower East Rift Zone event.[13]
+
+In 2008, a new eruption also began at the summit, and a persistent lava lake developed from 2010 onward. Its level rose and fell with reservoir pressure. An East Rift Zone intrusion and eruption in 2011 caused the lake to drop abruptly by about 140 meters. The changing lake level offered a visible expression of the connection between summit and flank.[15]
+
+A new shoreline formed by lava entering the sea has a life of its own. Lava adds land; waves and gravity keep reshaping its edge. Counting a new area as land is a different question from establishing that it has become stable, lasting ground that people can enter.
+
+08 2018: The Flank Erupts, the Summit Sinks
+
+In the spring of 2018, the summit lava lake stood high, and monitoring showed pressure building within the system. On April 30, Puʻu ʻŌʻō collapsed, and magma continued moving down the East Rift Zone toward lower elevations. Lava first appeared at the surface in Leilani Estates on May 3; a magnitude 6.9 earthquake struck the south flank on May 4. That sequence matters: surface lava appeared before the earthquake, so the earthquake cannot be treated as the single switch that started all lava activity.[16]
+
+Some of the first magma to erupt had spent years stored underground in the rift zone, cooling and becoming more viscous. From mid-May onward, hotter, newly arrived magma changed the way the lava flowed. By late May, the eruption was concentrated mainly at fissure 8, later named Ahuʻailāʻau. On June 3, lava reached Kapoho Bay.[16]
+
+This outlet lay more than 900 meters below the summit. Once a conduit capable of carrying magma had formed, pressure from the magma column favored sustained lava discharge. The summit lava lake had dropped out of sight before May 10. As reservoir pressure fell, the overlying rock lost sufficient support and began to subside in repeated collapses.[16]
+
+There were 62 summit collapse events in 2018, the last on August 2. Parts of the summit deepened by more than 500 meters, and the collapse volume was about 0.8 cubic kilometers. Meanwhile, the lower East Rift Zone erupted roughly 1.5 cubic kilometers of lava, covering 35.5 square kilometers—including newly formed coastal land—and burying more than 700 buildings.[16]
+
+One figure describes the volume created by subsidence; the other estimates the amount of lava erupted. There is no reason to expect them to match. Magma also came from continuing supply and material stored within the rift zone. Surface collapse volume and erupted lava volume are different quantities, estimated by different methods. Forcing them into the image of a single box being emptied misreads the process.
+
+09 Collapse Can Push Lava Out, Too
+
+Describing 2018 as “magma drains through the rift, and the summit sinks” tells only the first half of the story. HVO also observed that lava discharge at the lower East Rift Zone’s fissure 8 vent increased in the hours following a summit collapse. The descending rock compressed the magma storage system, sending a pressure pulse through the connected conduits toward the lower outlet. The summit and rift zone formed a two-way feedback system.[16]
+
+A 2020 study described the event as a cascade: relatively localized blockage and pressurization in the existing conduit system at Puʻu ʻŌʻō drove magma into the flank; subsequent changes in outlets, deformation, and collapse widened the disruption. The study framed this interpretation as what “the data suggest,” rather than claiming that a single trigger had been conclusively established.[17]
+
+The mechanism behind the explosions is also being reconsidered. A 2024 study in Nature Geoscience compared seismic, infrasound, and radar observations with numerical simulations for 12 explosions in May 2018. Its findings support a collapse-driven mechanism: rock at the top of the reservoir suddenly dropped, compressing hot magmatic gas and rock debris beneath it and forcing them out through a conduit—much as stepping on the air bladder of a stomp rocket forces its contents outward.[18]
+
+This finding does not place every Kīlauea explosion in the same category. Expanding magmatic gas, contact between magma and external water, interactions between hot rock and water, and pressure pulses generated by collapse may all play roles in different events. Questions remain about the causes of the 1790 explosions, and similarities in appearance alone do not justify applying the same explanation to 1924 and 2018.[8][9][18]
+
+Forecasting therefore requires continual attention to whether the system itself is changing, beyond watching for signs of another familiar eruption. An outlet used for years can shift within days. Relationships between pressure and lake level that once proved useful may also change when a new conduit opens.
+
+10 From Lava to Water, and Back Again
+
+The changes of 2018 went beyond the shape of the crater. On July 25, 2019, standing water was first observed at the bottom of the collapsed Halemaʻumaʻu crater. Groundwater gradually entered the crater, and the lake grew for about 17 months, eventually covering more than 3 hectares and reaching a depth of roughly 50 meters. Its surface temperature was about 70 to 85°C: this was a lake influenced by the volcano’s thermal system.[20]
+
+The lake drew geologists’ attention to the possible consequences of magma meeting water, but the presence of water did not make a powerful explosion inevitable at the next eruption. What actually happened was that, on the evening of December 20, 2020, lava erupted from fissures in the crater walls and entered the lake, rapidly boiling away the water and forming a new lava lake.[20][21]
+
+Nor had the summit reservoir been completely drained in 2018. Renewed deformation and subsequent eruptions showed that the system still held magma and continued receiving it. From 2020 to 2023, several summit eruptions gradually filled the low ground left by the collapse.[21]
+
+There is another scale here that is easy to misread: a local rise of several hundred meters in the lava lake surface does not mean that the entire caldera has returned to its pre-2018 state. Adding the volumes USGS lists for the five main eruptions gives about 0.203 cubic kilometers of lava emplaced by September 2023—roughly one-quarter of the approximately 0.8 cubic kilometers of collapse volume in 2018. Differences in crater-wall slopes and the extent of the fill mean that height and volume cannot be converted directly into one another.[16][21]
+
+Photographs from 2017, 2019, and 2021 show three very different summit landscapes. When identifying today’s terrain, the date of a photograph matters as much as the crater’s name.
+
+11 Why Lava Fountains Return in Episodes
+
+In 2024, Kīlauea erupted briefly in the Southwest Rift Zone, then near Nāpau in the East Rift Zone. The summit eruption that began on December 23 developed a distinct episodic pattern: high fountains ran for a time, stopped, and returned after a pause. Researchers number these stronger fountaining phases as separate episodes.[22][23][24]
+
+The recurring thread is the buildup and release of pressure. Before many episodes, the summit ground inflates; when fountaining begins, it switches to deflation, indicating that magma is leaving. As gas-rich basalt approaches the surface and pressure drops, bubbles form and gases expand, driving spattering and high fountains. But vent resistance, conditions in the storage regions, and underground pathways also play a part. Each episode cannot be reduced to the same simple process of a bubble bursting.[24]
+
+New styles of discharge can also appear between strong fountains. From September 14 to 16, 2026, six new vents opened near the base of Halemaʻumaʻu’s northwest wall. They produced small lava flows without high fountains, so the activity was not counted as episode 55. Another shallow magma intrusion occurred from September 30 to October 1. This shows that magma can change pathways even within the same ongoing eruption.[24][25]
+
+As of 8:50 a.m. HST on October 3, 2026, HVO reported no lava overflow or spattering from the north and south vents during the previous day, although strong glow and flames remained. The September 30–October 1 intrusion had not reactivated, and no unusual activity was observed outside the summit. The update still allowed for episode 55 fountaining, but irregular changes between inflation and deflation meant that the earlier forecast window could no longer be modeled.[26]
+
+This is an observation with a specific timestamp. An active volcano can pause within an eruptive period, and glow at a vent does not mean that high fountains are occurring. Visitors hoping to see flowing lava need to consult the updates and park access information available when they depart. The fact that this is an active volcano cannot guarantee that view.
+
+12 The Six New Vents in the Footage
+
+The companion short video, “Hawaii’s Kīlauea Volcano Just Opened Up 6 New Vents,” was uploaded by Astrum Earth on October 2, 2026, and runs for 98 seconds. Its subject is the opening of six new vents near the base of Halemaʻumaʻu’s northwest wall on September 14–16. The upload came roughly half a month after the event, and the actual filming dates of all the individual clips are not identified.[27][32]
+
+The most important visual distinction is between the earlier fountains and the new lava flows. The short intercuts previous high fountains, aerial views of the new vents, and nighttime lava flows. HVO explicitly recorded that the new fissures opened passively and mainly released overflowing lava, without high fountains. This activity was not counted as episode 55. The six vents are multiple surface outlets of the same volcanic system.[24][32]
+
+The video’s figures of “about 100 million gallons” and “35 acres” correspond to the approximately 400,000 cubic meters of lava and 14 hectares of area shown on HVO’s revised map. In US units, 100 million gallons convert to about 379,000 cubic meters, and 35 acres to about 14.2 hectares. Both sets of figures are rounded estimates for the new flow field produced over those two days, not the total capacity of the magma storage region.[27][32]
+
+Why did new outlets appear at this point? Monitoring supports continued pressurization and changing pathways at the summit; the new fissures gave magma another route upward. The precise trigger remains under study. This short video can raise the question, while earthquakes, deformation, and field observations help test the explanation. When another underground intrusion occurred at the end of September, the earlier forecast for the timing of the next fountain episode became harder to sustain.[25][26]
+
+Set against the longer history, this event has clear points of comparison: lava shifted to Kupaianaha in 1986, magma traveled far down the East Rift Zone in 2018, and new summit fissures appeared in 2026. Their scales and consequences differ, but in each case the route by which magma reached the surface changed. A second companion video is HVO’s 45-second time-lapse of episode 54 on August 25, 2026, compressing about nine hours of activity. It provides a view of the fountains starting, lava spreading, and activity stopping.[13][16][28]
+
+13 Reading History in the Landscape Beneath Your Feet
+
+In Hawaiʻi Volcanoes National Park, a useful sequence of observation begins at the summit. Look at the broad depression of Kaluapele and the active area of Halemaʻumaʻu, then distinguish the crater walls, faults, and lava added later. From here, asking which parts sank and which were filled again often reveals more about the volcano than searching for a red point of light.[1][16][21]
+
+At Kīlauea Iki, read the open black ground as the solidified lava lake of 1959. Look at the Puʻupuaʻi cinder cone and the location of the former vent, and distinguish fountain deposits from lava accumulated within the lake. The landscape displays both the process of lava erupting and the place where that lava finally came to rest.[10][11]
+
+At Nāhuku, pay attention to the tube’s ceiling, walls, and interior shape. How did the lava that once flowed here form a crust, retain heat, and keep moving? Why did it leave a hollow passage when it drained away? Its age of about 500 years points to a building phase that precedes modern photographs.[14]
+
+Around Maunaulu, the 1969–1974 flow field, tree molds left where lava hardened around trunks and the trees burned away, and Maunaulu’s low shield and former vents help reveal what happened when lava met the existing forest. The cliffs of the south flank show change on another scale: faults and gravity are also slowly reshaping this broad, gentle volcano.[6][12]
+
+These are suggestions for reading landforms; open areas and trail conditions must be checked against the NPS notices for that day. The traditions of Pele do more than add a story to a visitor attraction. For many Native Hawaiians, this is living land with historical relationships. Understanding the volcano’s physical processes and respecting those relationships can be part of the same act of observation.[4]
+
+14 The Changes That Will Shape Its Future
+
+The geological record gives us reason to expect further shifts in pathways, accumulation of lava, and deformation at Kīlauea’s summit. It also shows that explosive-dominated periods have occurred. Yet similar processes in the past cannot supply a list of events for a particular future year.[1][7][26]
+
+The most useful things to track are whether deep magma supply continues, how pressure changes in shallow reservoirs, whether new intrusions enter the rift zones, how stress adjusts on the south flank, and what roles gases and groundwater play in a given event. These variables do not move in step: more magma need not reach the surface immediately, and a surface eruption need not relieve all the pressure underground.[5][25]
+
+Research still cannot fully establish the shape and connections of each magma storage region, and gaps remain in our understanding of what drove some ancient explosions. The models of the 2018 collapse and the 2024 research on volatiles show how new evidence can alter familiar explanations. Keeping those gaps in view helps explain why volcano monitoring keeps updating, rather than delivering a single permanent answer.[7][8][18]
+
+Kīlauea’s power lies in bringing processes usually hidden within immense spans of geological time into changes that people can witness, measure, and remember. Hundreds of thousands of years of mountain-building, centuries-long eruptive periods, and hours of pressure release meet on the same ground. Today’s black surface and vast crater are the temporary shapes those processes have left behind.
+
+Sources
+
+[1] Geology and History of Kīlauea / USGS HVO / 2023-11-29; historical overview
+https://www.usgs.gov/volcanoes/kilauea/science/geology-and-history-kilauea
+
+[2] Volcanoes · Hawaiian hot spot / NPS / 2021-02-01
+https://www.nps.gov/havo/learn/nature/volcanoes.htm
+
+[3] Lava / NPS / 2023-12-06
+https://www.nps.gov/havo/learn/nature/lava.htm
+
+[4] Kīlauea / NPS / 2026-04-23
+https://www.nps.gov/havo/learn/nature/kilauea.htm
+
+[5] Volcano Watch: Where is magma stored in Kīlauea? / USGS HVO / 2024-01-11
+https://www.usgs.gov/observatories/hvo/news/volcano-watch-where-magma-stored-kilauea
+
+[6] Volcano Watch: Volcano slides are often the cause of strong earthquakes / USGS HVO / 1992-06-05; used only for the mechanism of flank movement
+https://www.usgs.gov/news/volcano-watch-volcano-slides-are-often-cause-strong-earthquakes
+
+[7] Insights into magma storage depths and eruption controls... / Lerner et al. / EPSL / 2024; DOI: 10.1016/j.epsl.2024.118579
+https://www.usgs.gov/publications/insights-magma-storage-depths-and-eruption-controls-kilauea-volcano-during-explosive
+
+[8] Volcano Watch: 1790 was a bad year at Kīlauea / USGS HVO / 2021-08-12
+https://www.usgs.gov/observatories/hvo/news/volcano-watch-1790-was-bad-year-kilauea
+
+[9] The May 1924 Explosive Eruption of Kīlauea / USGS HVO / Historical reference page
+https://www.usgs.gov/volcanoes/kilauea/science/may-1924-explosive-eruption-kilauea
+
+[10] 1959 Kīlauea Iki Eruption / USGS HVO / 2023-11-19
+https://www.usgs.gov/volcanoes/kilauea/science/1959-kilauea-iki-eruption
+
+[11] Kīlauea Iki / NPS / 2025-12-24
+https://www.nps.gov/havo/planyourvisit/hike_day_kilaueaiki.htm
+
+[12] Maunaulu / Puʻuhuluhulu; 1960 Kapoho; 1969–1974 Maunaulu / NPS / USGS HVO / 2021-09-30; historical reference pages
+https://www.nps.gov/havo/planyourvisit/hike_day_puuhuluhulu.htm
+https://www.usgs.gov/volcanoes/kilauea/science/1960-kapoho-eruption-provided-lesson-kilauea-behavior
+https://www.usgs.gov/volcanoes/kilauea/science/1969-1974-maunaulu-eruption
+
+[13] The Puʻu ʻŌʻō Eruption Lasted 35 Years / USGS HVO / 2023-11-22
+https://www.usgs.gov/volcanoes/kilauea/science/puuoo-eruption-lasted-35-years
+
+[14] Nāhuku; Lava Tubes / NPS / 2026-08-06; 2026-04-20
+https://www.nps.gov/havo/planyourvisit/day-hike-nahuku.htm
+h
+t
+t
+p
+s
+:
+/
+/
+w
+w
+w
+.
+n
+p
+s
+.
+g
+o
+v
+/
+h
+a
+v
+o
+/
+l
+e
+a
+r
+n
+/
+n
+a
+t
+u
+r
+e
+/
+l
+a
+v
+a
+-
+t
+u
+b
+e
+s
+.
+h
+t
+m
+
+[15] Chronology of Kīlauea's summit eruption, 2008–2018 / USGS HVO / 2023-11-23
+https://www.usgs.gov/volcanoes/kilauea/science/chronology-kilaueas-summit-eruption-2008-2018
+
+[16] 2018 lower East Rift Zone Eruption and Summit Collapse / USGS HVO / 2023-11-24
+https://www.usgs.gov/volcanoes/kilauea/science/2018-lower-east-rift-zone-eruption-and-summit-collapse-kilauea
+
+[17] The cascading origin of the 2018 Kīlauea eruption... / Patrick et al. / Nature Communications / 2020; DOI: 10.1038/s41467-020-19190-1
+https://www.usgs.gov/publications/cascading-origin-2018-kilauea-eruption-and-implications-future-forecasting
+
+[18] Explosive 2018 eruptions... collapse-induced stomp-rocket mechanism / Crozier et al. / Nature Geoscience / 2024; DOI: 10.1038/s41561-024-01442-0
+https://www.usgs.gov/publications/explosive-2018-eruptions-kilauea-driven-a-collapse-induced-stomp-rocket-mechanism
+
+[19] How volcanoes form / British Geological Survey / Basic mechanism of partial melting in the mantle
+https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/how-volcanoes-form-2/
+
+[20] 2019–2020 Summit Water at Kīlauea / USGS HVO / 2023-11-25
+https://www.usgs.gov/volcanoes/kilauea/science/2019-2020-summit-water-kilauea
+
+[21] December 2020–September 2023 Summit Eruptions / USGS HVO / 2023-11-26
+https://www.usgs.gov/volcanoes/kilauea/science/december-2020-september-2023-kilauea-summit-eruptions
+
+[22] June 2024 Southwest Rift Zone Eruption / USGS HVO / 2024-06-27
+https://www.usgs.gov/volcanoes/kilauea/science/june-2024-kilauea-southwest-rift-zone-eruption
+
+[23] September 2024 Nāpau Eruption / USGS HVO / 2024-11-21
+https://www.usgs.gov/volcanoes/kilauea/science/september-2024-napau-eruption
+
+[24] Eruption Information / USGS HVO / From 2024-12-23; live episode table checked through 2026-09
+https://www.usgs.gov/volcanoes/kilauea/science/eruption-information
+
+[25] Volcano Watch: An intrusion during an eruption at the summit of Kīlauea / USGS HVO / 2026-10-01
+https://www.usgs.gov/observatories/hvo/news/volcano-watch-intrusion-during-eruption-summit-kilauea
+
+[26] Kīlauea Daily Update / USGS HVO / 2026-10-03 08:50 HST
+https://www.usgs.gov/volcanoes/kilauea/volcano-updates
+
+[27] Hawaii’s Kīlauea Volcano Just Opened Up 6 New Vents / Astrum Earth / YouTube Shorts / 2026-10-02; 98 seconds; secondary science explainer
+https://www.youtube.com/shorts/Cq606VkcqIA
+
+[28] August 25, 2026: Episode 54 lava fountaining from B1cam / USGS HVO / 2026-08-25; 45-second time-lapse
+https://www.usgs.gov/media/videos/august-25-2026-timelapse-video-kilauea-episode-54-lava-fountaining-b1cam
+
+[29] Two hundred years of written observations of Kīlauea’s summit activity / USGS HVO / 2023-07-13
+https://www.usgs.gov/observatories/hvo/news/volcano-watch-two-hundred-years-written-observations-kilaueas-summit
+
+[30] Kīlauea Iki Trail Guide / NPS / Hawaiʻi Pacific Parks Association / 2013; cooling measured in drill holes and the mechanism of steam formation
+https://www.nps.gov/havo/planyourvisit/upload/kilauea-iki-trail-guide-2013.pdf
+
+[31] Hawaiian oral tradition describes 400 years of volcanic activity at Kilauea / Swanson / JVGR; USGS research abstract / 2008; DOI: 10.1016/j.jvolgeores.2008.01.033
+https://www.usgs.gov/publications/hawaiian-oral-tradition-describes-400-years-volcanic-activity-kilauea
+
+[32] New summit vents and lava flows September 14–16; Photo & Video Chronology / USGS HVO / Map revised 2026-09-23; field record 2026-09-15
+https://www.usgs.gov/media/images/september-23-2026-new-kilauea-summit-vents-and-lava-flows-september-14-16
+h
+t
+t
+p
+s
+:
+/
+/
+w
+w
+w
+.
+u
+s
+g
+s
+.
+g
+o
+v
+/
+o
+b
+s
+e
+r
+v
+a
+t
+o
+r
+i
+e
+s
+/
+h
+v
+o
+/
+n
+e
+w
+s
+/
+p
+h
+o
+t
+o
+-
+v
+i
+d
+e
+o
+-
+c
+h
+r
+o
+n
+o
+l
+o
+g
+y
+-
+n
+e
+w
+-
+f
+i
+s
+s
+u
+r
+e
+s
+-
+h
+a
+l
+e
+m
+a
+u
+m
+a
+u
+-
+k
+i
+l
+a
+u
+e
+a
+-
+s
+u
+m
+m
+i
+t
+
+Research notes
+The report draws mainly on USGS/HVO, the NPS, and publicly available research-paper abstracts, distinguishing historical dates, measured observations, model interpretations, and uncertainty about the future. The classic magma-supply–caldera explanation is considered alongside the 2024 studies of volatiles and collapse-driven eruptions. Paper citations are limited to public abstracts that were checked and do not imply a full-text reading of every paper. The organization of the material draws on Karpathy’s LLM Wiki (2026-04-04), with images, interactive diagrams, and videos supporting the reading.
+For the companion short video, public metadata was verified and 99 preview frames, spaced approximately one second apart and spanning 0–98 seconds, were inspected along with their onscreen captions. A continuous audio track and a complete transcript were not obtained. Scientific figures were checked against primary USGS records. The filming dates and sources of the edited shots have not all been established.
+The ages of 210,000–280,000 years and 155,000 years are geological estimates, not exact birthdays.
+For 2018, 0.8 km³ refers to collapse volume, while 1.5 km³ is the estimated lava volume erupted in the lower East Rift Zone. They measure different quantities.
+Adding the five eruption volumes for 2020–2023 gives 41+110.8+16.5+15.9+18.6=202.8 million m³, or about 0.203 km³. Dividing by 0.8 gives about 25%. This is the report’s own calculation and has not been extended through 2026.
+The boundaries of ancient explosive periods vary slightly with the deposits, dating methods, and criteria used to divide the record. The years 1000, 1500, and 1800 in the diagram are approximate boundaries between periods.
+The snapshot of current activity ends at 2026-10-03 08:50 HST. It is not a guarantee of conditions afterward or on the day of a visit.
+Video unit conversions: 100,000,000 US gallons×0.003785411784=378,541.1784 m³; 35 acres×0.40468564224=14.164 ha. Both agree with the rounded official estimates.

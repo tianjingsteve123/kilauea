@@ -1,0 +1,13 @@
+{
+  "images": [],
+  "videos": [
+    {
+      "id": "video54",
+      "page_url": "https://www.usgs.gov/media/videos/august-25-2026-timelapse-video-kilauea-episode-54-lava-fountaining-b1cam",
+      "date": "2026-08-25",
+      "duration_seconds": 45,
+      "credit": "USGS webcam video, B1cam on south rim; public domain",
+      "playback_url": "https://usgs-ocapsv2-public-output-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-08-26-12h30m26s-B1cam20260825M.avi--converted/MP4/vlc-record-2026-08-26-12h30m26s-B1cam20260825M.avi--converted.mp4"
+    }
+  ]
+}

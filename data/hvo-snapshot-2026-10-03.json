@@ -1,0 +1,27 @@
+{
+  "issuer": "USGS / Hawaiian Volcano Observatory",
+  "bulletin": "HAWAIIAN VOLCANO OBSERVATORY DAILY UPDATE",
+  "volcano": "Kīlauea",
+  "issued_hst": "2026-10-03T08:50:21-10:00",
+  "issued_utc": "2026-10-03T18:50:21Z",
+  "source_url": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates",
+  "evidence": "Verbatim excerpts verified against the dated USGS daily-update page. Its public URL rolls forward to newer bulletins.",
+  "source_text_sha256": "7c0578e4ffa17963e297dc54bea1a9c459e663739df35c60932aa31c4de5eac1",
+  "excerpts": [
+    {
+      "section": "Summary",
+      "original_en": "No overflows or spattering at north or south vents over the past day; strong glow and flames continue. No reactivation of Sept. 30–Oct. 1 intrusion. Earthquake activity continues underneath Halemaʻumaʻu. No anomalous activity outside the summit.",
+      "editorial_zh": "过去一天，北、南喷口没有熔岩溢流或喷溅，仍有强烈辉光与火焰。9月30日至10月1日的侵入没有重新活化；Halemaʻumaʻu 下方仍有地震，山顶以外未见异常活动。"
+    },
+    {
+      "section": "Overview",
+      "original_en": "Episode 55 fountaining remains a possibility during the ongoing Kīlauea summit eruption. It is also possible that intrusive activity below Kīlauea summit caldera could resume and potentially lead to the eruption of lava in a new location within the caldera.",
+      "editorial_zh": "此次持续山顶喷发仍可能出现第55幕高喷射型喷发。山顶破火山口下方的岩浆侵入也可能恢复，进而使熔岩从破火山口内的另一位置喷出。"
+    },
+    {
+      "section": "Analysis",
+      "original_en": "In the past 24 hours, there was no spattering or overflows at north or south vents. Forecast windows for a potential episode 55 can no longer be modeled due to the irregular changes in inflation and deflation. The north vent has produced the last 11 high fountain events (episodes 44–54). It is not possible to say with certainty that this activity will lead to the onset of another fountain event at this time, although conditions remain favorable.",
+      "editorial_zh": "过去24小时，北、南喷口没有喷溅或溢流。由于膨胀和收缩变化不规则，第55幕的预测窗口已无法继续建模。最近11次高喷射型活动（第44至54幕）都来自北喷口。条件仍有利于再次发生此类活动，但当时无法确定它是否会启动。"
+    }
+  ]
+}

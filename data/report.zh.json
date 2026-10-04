@@ -1,0 +1,469 @@
+{
+  "title": "Kīlauea",
+  "subtitle": "一座不断重写自己的火山",
+  "deck": "从海底诞生到熔岩铺地、山顶塌陷，追寻夏威夷大岛仍在成形的地貌。",
+  "asof": "2026年10月3日 · 夏威夷时间",
+  "intro": "在 Kīlauea，熔岩可以被喷向高空。这种高喷射型熔岩喷发（lava fountaining）可能在几小时内停歇；熔岩湖可以在几天内消失，山顶可以在一个夏天里下沉数百米。把这些变化放回漫长的建山历史中，才能看清它们之间的联系：地幔不断送来岩浆，山体内的通道不断调整，新熔岩覆盖旧地面，而地下的支撑又可能被抽走。",
+  "sections": [
+    {
+      "id": "times",
+      "number": "01",
+      "title": "一座山，三种时间",
+      "kicker": "READING THE LANDSCAPE",
+      "image": "youngmap",
+      "layout": "map",
+      "paragraphs": [
+        "Kīlauea 位于夏威夷大岛东南部，正处于盾状火山的主要建造阶段。它的轮廓宽而缓，许多游客首先看到的却是一个巨大的凹陷。两种地貌并不矛盾：火山的总体形状来自一层层铺开的熔岩，山顶的破火山口则记录着岩浆储存系统失去支撑后的下沉。[1]",
+        "理解它，要同时看三种时间尺度。几十万年的尺度解释它如何从海底长成火山；数百至上千年的尺度解释喷发风格为何转换；几小时至几个月的尺度解释一次喷发如何开始、停顿、转移出口，甚至牵动整座山体。把短暂的停歇当成生命终结，或把一次壮观的熔岩喷射当成全部历史，都会忽略最重要的过程。",
+        "USGS 依据海底样品和钻孔，估计 Kīlauea 最初的碱性玄武岩约在21万至28万年前喷出，约15.5万年前进入盾状建造阶段。这些年龄来自地质估计，会随新样品和测年方法的更新而调整，并不等于今天某片裸露地面的年龄。[1]",
+        "事实上，约90%的地表被过去1,000年内的熔岩流覆盖。地面如此年轻，反而让早期历史难以直接读取。地质学家必须寻找断崖中的旧熔岩、海底岩石、钻孔与火山灰层；一片连续的黑色荒原，可能遮住数百次喷发和很长的沉寂。[1]"
+      ],
+      "takeaway": "年轻的地表，覆盖着更古老的火山。"
+    },
+    {
+      "id": "hotspot",
+      "number": "02",
+      "title": "岛链从地幔开始",
+      "kicker": "THE DEEP ENGINE",
+      "layout": "hotspot",
+      "paragraphs": [
+        "夏威夷岛链的走向，给出了它如何形成的第一条线索。太平洋板块向西北移动；相比之下，持续供热的热点移动得较慢。新火山在热点上方生长，旧火山被板块带走。因此，沿岛链向西北看，整体上会看到更古老、侵蚀更深的岛屿；大岛仍靠近活跃供浆区。[2]",
+        "热点通常用上升的高温地幔物质来解释。这里的地幔主要是固态岩石；在上升过程中，压力降低，可以发生部分熔融，产生岩浆。熔体随后汇集、上升，进入地壳中的储存与输送系统。热点在深部是什么形状、延伸多远，仍在研究。示意剖面呈现的是解释，不能当成地下管道的实拍。[2][19]",
+        "Kīlauea 的喷出物以玄武岩为主。相对低的二氧化硅含量、高温和较低黏度，让熔岩容易铺展；反复流动、冷却、叠加，逐渐建成宽缓的盾状山体。NPS 给出的典型喷出熔岩温度约为1,150°C，具体喷发和流动位置会有差异。[3]",
+        "大岛的五座主要火山，是同一片热点区域内先后成长、部分重叠的火山体。Kīlauea 虽然贴着 Mauna Loa 的东侧生长，仍有自己的山顶、裂谷与储浆系统。理解它的活动，必须追踪这套系统的压力、气体和通道，而不能只看附近最高的山。[1][2][4]",
+        "最终，板块会把它带离高供浆区，主要建造阶段将结束。那是火山生命史的远期变化；近几十年的山顶或裂谷转换，发生在仍然活跃的建造阶段内部，不能直接解读为这座火山正在衰老。"
+      ],
+      "takeaway": "板块移动解释岛链；岩浆的储存和出口解释眼前的变化。"
+    },
+    {
+      "id": "plumbing",
+      "number": "03",
+      "title": "岩浆在地下如何改道",
+      "kicker": "ANATOMY OF A VOLCANO",
+      "layout": "plumbing",
+      "paragraphs": [
+        "Kīlauea 的山顶大破火山口也称 Kaluapele；Halemaʻumaʻu 是其中长期活跃的火口区域。山顶向外延伸两条主要裂谷带：东裂谷带和西南裂谷带。岩浆可以在山顶喷出，也可以沿地下裂隙横向推进，在很远的侧翼重新到达地表。[4]",
+        "监测资料支持地下存在多个储浆区的判断。HVO 在2024年的说明中，区分了 Halemaʻumaʻu 下约1至2公里的浅储库，与山顶南侧约3至5公里深、较大的储浆区；后者还向主要裂谷供浆。它们相互联系，却不会每次都同步响应。具体形状、连接位置与深度仍依赖模型推断。[5]",
+        "储浆区有液态熔体、晶体较多的部分熔融物质，以及周围较冷、较脆的岩石。进入的岩浆多于离开的岩浆时，压力通常上升，地表可能鼓起；岩浆沿裂谷侵入或喷出后，压力可能下降，地表随之收缩。只有部分地下侵入最终产生地表喷发。[5]",
+        "南坡的移动也在改变火山。巨大的火山体向海方向缓慢移动，断层反复滑动，形成 Hilina 一带的断崖。岩浆侵入会推开裂谷，侧翼运动又会改变裂隙和应力；火山活动由岩浆与山体共同塑造。[6]",
+        "科学家通过地震的位置、地面形变、气体与岩石成分推断地下过程。第08章的交互剖面中，储库和箭头表示依据这些资料推断的联系，不是按比例绘出的空洞，也不表示整条通道始终畅通。"
+      ],
+      "takeaway": "岩浆供给、压力积累、通道改变和侧翼移动，共同决定岩浆从哪里出来。"
+    },
+    {
+      "id": "cycles",
+      "number": "04",
+      "title": "被新熔岩遮住的历史",
+      "kicker": "2,500 YEARS OF CHANGE",
+      "layout": "timeline",
+      "paragraphs": [
+        "近代照片让 Kīlauea 显得像一座主要流淌熔岩的火山。更长的地质记录显示，过去约2,500年，它曾交替经历以火山碎屑为主和以熔岩流为主的阶段。这里的“阶段”可以延续数百年，并不表示每一天都在爆炸或喷出熔岩。[1]",
+        "约2,200年前，早期的 Powers 破火山口形成，随后出现持续约1,200年的爆炸主导阶段。约公元850至950年间一次强烈喷发，将约4.4公斤重的岩块抛到至少5公里外。玄武岩的流动性并不能消除这种历史记录。[1]",
+        "约公元1000年后，熔岩重新大量喷出，填平旧破火山口并形成 Observatory shield。约1400年之后开始的 ʻAilāʻau 喷发延续约60年，熔岩从山顶附近铺向东裂谷以北的大片区域。约公元1000至1500年的整个溢流期，比这一次喷发长得多。[1]",
+        "现今山顶破火山口在约1470至1510年间塌陷形成，后来又多次回填和下沉；约1500至1800年前后，又进入一个长时间的爆炸主导阶段。19世纪初以来，总体重新以熔岩流为主，期间仍会夹杂爆炸与塌陷。[1]",
+        "USGS 的经典解释强调供浆变化：熔岩大量累积时，火口逐渐填高；储浆系统失去足够支撑时，山顶下沉；若深火口允许外部水接近岩浆，爆炸条件可能改变。2024年的晶体包裹体研究又发现，古代爆炸期岩浆中较多的富二氧化碳流体，可能增强浮力、上升速度和喷发能量。供浆、地下水、气体和通道形态，需要一起考虑。[1][7]",
+        "1823年8月1日，William Ellis 在夏威夷向导带领下来到山顶，西方对 Kīlauea 的同期书面观察记录由此开始。此前已有数百年的原住民观察与口述知识。1911至1912年，Perrett、Jaggar 的驻留和 HVO 的成立，让观察逐渐从零散游记走向持续记录。近代文献集中于熔岩主导期，也容易让后来的人低估更早的爆炸史。[29]"
+      ],
+      "takeaway": "这些是历史阶段，尚不能用来排出下一次转换的日期。"
+    },
+    {
+      "id": "1790",
+      "number": "05",
+      "title": "1790：湿灰留下了足迹",
+      "kicker": "MEMORY IN ASH",
+      "image": "footprints",
+      "layout": "photo",
+      "paragraphs": [
+        "在 Kīlauea 山顶西南侧，湿火山灰保存了人们走过的脚印。地层研究把主要足迹层与1790年喷发早期落下的湿灰联系起来；足长测量显示，许多脚印可能来自妇女和儿童。留下足迹的人具体是谁、后来经历了什么，仍不能由脚印本身判断。[8]",
+        "1790年的一系列喷发中，炽热、富含火山灰的碎屑涌浪扫过山顶西侧，至少到达约3.5公里外。大量人遇难，包括与 Keōua 有关的一行人。死亡人数来自历史记述与地质重建，存在很大不确定性；可以确认的是，这不是只有慢速熔岩推进的灾害。[1][8]",
+        "然而，仅凭火山灰和深火口，不足以判定这次喷发一定由地下水蒸汽驱动。USGS 在2021年专文中指出，1790年地下水受热变成蒸汽、进而驱动爆炸的解释，尚缺乏决定性证据；岩浆气体在通道暂时封闭后增压，也是需要考虑的解释。连“1790年发生山顶塌陷”这个常见前提，也不能视为已证实。[8]",
+        "脚印、灰层、口述记忆和后来的观察，各自保存了一部分信息。夏威夷关于 Pele 与 Hiʻiaka 的传统，也保存着人们对土地生成和山顶变化的认识；研究认为，其中一些情节可能与15世纪长喷发及随后的破火山口形成呼应。口述传统可与地质资料对照阅读，保留其文化意义，也保留年代和成因上的不确定性。[1][4][31]",
+        "1924年，Halemaʻumaʻu 熔岩湖排空、岩浆向东裂谷迁移之后，火口持续塌陷，5月约两周半内发生50余次爆炸。官方的主要解释是地下水接触热岩产生蒸汽，塌落岩石短暂堵塞通道，增压后再被喷出。但巨坑主要来自坍塌：估算显示，抛出物的体积只占火口扩大体积约0.4%。地面下沉与岩块被炸出同时发生，体积却不能混为一谈。[9]"
+      ],
+      "takeaway": "足迹让历史变得具体，成因仍须靠证据辨认。"
+    },
+    {
+      "id": "1959",
+      "number": "06",
+      "title": "1959：黑色地面曾是液体",
+      "kicker": "A LAKE BECOMES A LANDSCAPE",
+      "image": "iki",
+      "layout": "photo",
+      "paragraphs": [
+        "今天进入 Kīlauea Iki，脚下的开阔黑色地面，是1959年喷发留下的凝固熔岩湖。那次喷发发生在11月14日至12月20日之间，高喷射型喷发反复将熔岩送入火口。Puʻupuaʻi 火山渣锥旁的喷口位置，将一片静止地面与当年的流动过程连接起来。[10][11]",
+        "熔岩湖先从外向内冷却：表面形成硬壳时，深处还保留熔体。根据历次钻孔测得的冷却速率，科学家估计它在1990年代中期已完全凝固，内部仍有余热。雨水沿裂隙渗入，遇到热岩后汽化，形成地表蒸汽。这是一片已经凝固、仍在散热的岩体；单凭蒸汽，无法判断出现了新的喷发。[11][30]",
+        "1959年的意义还在于，它提供了研究储浆系统、岩浆成分与冷却过程的重要机会。2024年的研究将1959 Kīlauea Iki、1960 Kapoho、2018年东裂谷的晶体包裹体，与古代爆炸期样品比较，发现浅层储浆持续了数百年，而更深的储浆位置和挥发分条件发生过变化。[7][10]",
+        "1959年喷发结束时，山顶储库仍有大量岩浆。1960年1月，低海拔东裂谷的 Kapoho 喷发开始，随后山顶下沉，Halemaʻumaʻu 再次塌陷；Kapoho 村落则被熔岩覆盖。1969至1974年，Maunaulu 又从裂隙处的熔岩喷射发展为持续漫溢，累积约3.5亿立方米熔岩，建成高出原地面约121米的熔岩盾，还填没附近的旧坑。喷发出口改变，整片地形也随之重塑。[12]"
+      ],
+      "takeaway": "在 Iki 看到的凝固熔岩湖，是可以步入的喷发记录。"
+    },
+    {
+      "id": "puu",
+      "number": "07",
+      "title": "35年，喷发出口不断迁移",
+      "kicker": "PUʻU ʻŌʻŌ · 1983–2018",
+      "image": "lavastream",
+      "layout": "photo",
+      "paragraphs": [
+        "1983年1月3日开始的 Puʻu ʻŌʻō 喷发，在东裂谷延续到2018年。它近乎连续地释放熔岩，却从未保持同一种地表形态：最初间歇发生的高喷射型喷发堆出陡峭的火山渣锥；1986年活动转移到约3公里外的 Kupaianaha，更多表现为持续溢流，造出低缓的熔岩盾。[13]",
+        "随后，喷口再次回到 Puʻu ʻŌʻō 一带。熔岩管把热量和熔岩送得更远。流动表面结壳以后，内部仍继续流动，形成保温通道；当输送停止，留下的空洞就是熔岩管。Nāhuku 提供了观察这种地貌的入口，但它约有500年历史，不能当成1983年之后喷发的遗迹。[13][14]",
+        "长时间溢流不断造出新地面，也使低海拔社区承受长期风险。1990年，管道输送的熔岩覆盖 Kalapana 的部分地区。整个 Puʻu ʻŌʻō 喷发约产生4.4立方公里熔岩，覆盖144平方公里地面，并新增约177公顷陆地。这些是1983至2018年的累计量，不是2018年下东裂谷事件的统计。[13]",
+        "2008年，山顶也开始了新的喷发活动；2010年起形成持续的熔岩湖。山顶湖面随储库压力涨落，2011年一次东裂谷侵入与喷发，曾让它骤降约140米。湖面变化使人们得以看见山顶与侧翼之间的联系。[15]",
+        "熔岩入海形成的新岸线同样会继续变化：熔岩增添土地，海浪与重力继续调整边缘。把一块地面计入新增陆地面积，和判断那里已成为长期稳定、可以进入的地面，是不同的问题。"
+      ],
+      "takeaway": "长期供浆可以维持喷发，地表出口仍会反复重组。"
+    },
+    {
+      "id": "2018",
+      "number": "08",
+      "title": "2018：侧翼喷发，山顶下沉",
+      "kicker": "THE SYSTEM REORGANIZES",
+      "image": "collapse2018",
+      "layout": "photo",
+      "paragraphs": [
+        "2018年春，山顶熔岩湖处于高位，监测显示系统内压力正在积累。4月30日，Puʻu ʻŌʻō 塌陷，岩浆沿东裂谷继续向低海拔地区推进。5月3日，Leilani Estates 首次出现地表熔岩；5月4日发生南坡6.9级地震。时间顺序很重要：地表熔岩先于这次地震出现，不能把地震当作启动全部熔岩活动的唯一开关。[16]",
+        "最初喷出的部分岩浆，已在裂谷地下储存并冷却多年，较黏稠。5月中旬以后，更热的新岩浆到来，流动表现也随之改变。到5月底，喷发主要集中在第8号裂隙，后来命名为 Ahuʻailāʻau；6月3日，熔岩抵达 Kapoho Bay。[16]",
+        "这个低海拔出口，比山顶低900多米。一旦建立可供输送的通道，岩浆柱的压力有利于持续排出熔岩。山顶熔岩湖在5月10日前已降到看不见；储库压力下降，覆盖其上的岩石失去足够支撑，随后发生反复下沉。[16]",
+        "2018年共有62次山顶塌陷事件，最后一次发生在8月2日。山顶局部加深超过500米；塌陷体积约0.8立方公里。与此同时，下东裂谷喷出的熔岩约1.5立方公里，覆盖35.5平方公里，包括新形成的海岸土地，掩埋超过700栋建筑物。[16]",
+        "一个数字描述地表下沉所形成的体积，另一个描述喷出熔岩的估算量，不能要求两者相等。岩浆还来自持续供给与裂谷内部储存；地表坍塌体积和喷出熔岩体积，本来就不是同一个量，估算方法也不同。用“倒空一个箱子”的比喻强行把两者凑在一起，会误读整个过程。"
+      ],
+      "takeaway": "数十公里之外的新出口，改变了山顶的支撑条件。"
+    },
+    {
+      "id": "feedback",
+      "number": "09",
+      "title": "塌陷也能推动熔岩流出",
+      "kicker": "A TWO-WAY CONNECTION",
+      "layout": "feedback",
+      "paragraphs": [
+        "把2018年解释为“裂谷排浆，山顶下沉”，只讲到了前半段。HVO 还观察到，山顶一次塌陷后的数小时，下东裂谷第8号喷口的熔岩流出速率会增强。下沉岩块挤压储浆系统，压力脉冲又沿相连通道传向低海拔出口。山顶与裂谷之间存在双向反馈。[16]",
+        "2020年的研究把这场事件描述为级联过程：Puʻu ʻŌʻō 既有通道中相对局部的堵塞和增压，推动岩浆进入侧翼；随后，出口改变、山体形变与塌陷又让变化进一步扩大。研究用“数据表明”来表达这一解释，而非宣称只有一个已完全确定的触发因素。[17]",
+        "爆炸机制也在被重新认识。2024年《Nature Geoscience》研究对2018年5月的12次爆炸进行了地震、次声、雷达与数值模拟比较。其结果支持一种塌陷驱动机制：储库顶部岩块突然下沉，压缩下方高温岩浆气体与岩屑，迫使它们经通道喷出，类似踩压气囊把内容物向外推送。[18]",
+        "这项结果并不把所有 Kīlauea 爆炸归为同一类型。岩浆气体膨胀、岩浆与外部水接触、热岩与水作用、塌陷产生压力脉冲，都可能在不同事件中起作用。1790年仍有成因疑点，1924年与2018年也不宜只靠外观相似就相互套用。[8][9][18]",
+        "因此，预报需要持续追踪系统是否正在改变，而不只是寻找“又一次同样喷发”的迹象。长期熟悉的出口，可以在几天内转移；曾经有效的压力与湖面关系，也可能因新通道而改变。"
+      ],
+      "takeaway": "排出岩浆引发塌陷；塌陷又能改变压力与喷出速率。"
+    },
+    {
+      "id": "water",
+      "number": "10",
+      "title": "从熔岩到水，再回到熔岩",
+      "kicker": "HALEMAʻUMAʻU · 2019–2023",
+      "image": "waterlake",
+      "layout": "photo",
+      "paragraphs": [
+        "2018年改变的不只是火口形状。2019年7月25日，塌陷后的 Halemaʻumaʻu 底部首次观察到积水；地下水逐渐进入火口，湖面增长了约17个月，最终面积超过3公顷、深度约50米，表面温度约70至85°C。它是受火山热系统影响的湖泊。[20]",
+        "水湖让地质学家关注岩浆与水接触的潜在后果，却不能由“有水”直接推出下一次必定发生强烈爆炸。实际发生的是，2020年12月20日晚，火口壁裂隙喷出的熔岩进入湖内，迅速把水煮干，形成新的熔岩湖。[20][21]",
+        "山顶储库也没有在2018年被全部抽空。后来重新出现的地面形变及新的喷发，说明系统仍保存并继续获得岩浆。2020至2023年，多轮山顶喷发逐步填高塌陷后的低地。[21]",
+        "这里还有一个容易误读的尺度：局部湖面上升数百米，不等于整个破火山口已经恢复到2018年前。根据 USGS 所列五次主要喷发体积相加，截至2023年9月约有0.203立方公里熔岩填入，大致相当于2018年约0.8立方公里塌陷体积的四分之一。不同的坑壁坡度与填充范围，让高度和体积无法直接互换。[16][21]",
+        "2017、2019、2021年的旧照片，展示了三种很不同的山顶景象。辨认今天的地形时，照片日期和火口名称一样重要。"
+      ],
+      "takeaway": "水湖与熔岩湖的更替，记录着塌陷后的地形和热系统变化。"
+    },
+    {
+      "id": "today",
+      "number": "11",
+      "title": "熔岩喷射为何一幕接一幕",
+      "kicker": "EPISODIC FOUNTAINING · 2024–2026",
+      "image": "fountain",
+      "layout": "photo",
+      "paragraphs": [
+        "2024年，Kīlauea 先在西南裂谷、再在东裂谷 Nāpau 一带短暂喷发。12月23日开始的山顶喷发，随后呈现明显的幕式活动：高喷射型喷发持续一段时间，停止，经过休止后再次出现。研究者把这些较强的熔岩喷射阶段逐幕编号。[22][23][24]",
+        "这些幕式活动的共同线索，是压力积累与释放。许多幕开始前，山顶地表膨胀；熔岩喷射启动后，转为收缩，显示岩浆正在排出。富含气体的玄武岩在接近地表、压力下降时释放气泡，气体膨胀驱动喷溅与向高空的熔岩喷射。但喷口阻力、储浆区状态与地下通道同时参与，不能把每一幕都简化为同一个气泡破裂过程。[24]",
+        "强烈熔岩喷射之外，也会有新的熔岩流出方式。2026年9月14至16日，Halemaʻumaʻu 西北壁底部附近出现六个新喷口，喷出小规模熔岩流，但未出现高空熔岩喷射，因此没有被列作第55幕。9月30日至10月1日，又发生浅层岩浆侵入。这表明，即使在同一次持续喷发内部，岩浆仍可能换通道。[24][25]",
+        "截至2026年10月3日上午8:50（HST），HVO 通报称，过去一天北、南喷口没有熔岩溢流或喷溅，仍有强烈辉光与火焰；9月30日至10月1日的侵入没有重新活化，山顶以外未见异常活动。通报仍认为第55幕高喷射型喷发有可能发生，但因膨胀与收缩变化不规则，原有时间窗口已无法继续通过模型推算。[26]",
+        "这是一份有明确时间的观测快照。活火山可以在一次喷发期内暂停；喷口出现辉光，也不能据此判断正在发生高喷射型喷发。即将到访的游客是否能看到流动熔岩，需要看出发时的通报与公园开放信息，不能由“这是活火山”来保证。"
+      ],
+      "takeaway": "暂停是喷发过程的一部分；下一幕何时开始，仍可能无法确定。"
+    },
+    {
+      "id": "video",
+      "number": "12",
+      "title": "画面中的六个新喷口",
+      "kicker": "READING THE FOOTAGE",
+      "image": "current-vents",
+      "layout": "video",
+      "paragraphs": [
+        "伴读短片《Hawaii’s Kīlauea Volcano Just Opened Up 6 New Vents》，由 Astrum Earth 于2026年10月2日上传，长98秒。主题对应的是9月14至16日 Halemaʻumaʻu 西北壁底部附近出现六个新喷口的事件。上传日期与事件日期相隔约半个月，片中每段素材的实际拍摄日期并未全部标明。[27][32]",
+        "观看时，最需要分清的是此前的高喷射型喷发与新喷口的熔岩流。短片将此前的高空熔岩喷射、新喷口航拍与夜间熔岩流交叉剪辑。HVO 明确记录，新裂隙被动打开，主要是熔岩溢流，并未发生高喷射型喷发；这些活动也没有被列为第55幕。六个喷口，是同一火山系统出现多个地表出口。[24][32]",
+        "视频中的“约一亿加仑”和“35英亩”，与 HVO 修订地图里的熔岩体积约40万立方米、面积约14公顷对应。按美制加仑换算，一亿加仑约为37.9万立方米；35英亩约为14.2公顷。两组数值都是经取整的估计，描述这两天的新流场，而非储浆区总容量。[27][32]",
+        "新出口为何在此时出现？监测支持山顶仍处于增压和通道变化中；新裂隙为岩浆提供了另一条上升路线。具体触发过程仍在研究。短片可以引出问题，检验解释则需要地震、形变与现场观测。到9月底新的地下侵入发生，原先对下一幕熔岩喷射的时间预测更难维持。[25][26]",
+        "放到更长的历史中，这次事件有了清楚的参照：1986年熔岩转移到 Kupaianaha，2018年岩浆沿东裂谷远输，2026年山顶又出现新裂隙。尺度与后果不同，共同变化的是岩浆怎样到达地表。伴读的另一段影像，是 HVO 2026年8月25日第54幕的45秒缩时视频，实际约9小时活动被压缩，可用于观察熔岩喷射启动、熔岩扩展与停止。[13][16][28]"
+      ],
+      "takeaway": "新喷口让人看见的，是一套仍在调整出口的岩浆系统。"
+    },
+    {
+      "id": "field",
+      "number": "13",
+      "title": "从脚下的地貌读出历史",
+      "kicker": "A FIELD READER",
+      "image": "tube",
+      "layout": "field",
+      "paragraphs": [
+        "在火山国家公园，最有用的观察顺序可以从山顶开始：看 Kaluapele 的大范围凹陷和 Halemaʻumaʻu 的活跃区域，辨认坑壁、断层与后来铺入的熔岩。站在这里，先想“哪些部分下沉过，哪些部分又被填高”，往往比寻找一处红色亮点更能理解这座火山。[1][16][21]",
+        "在 Kīlauea Iki，把开阔黑地读作1959年的凝固熔岩湖；看 Puʻupuaʻi 火山渣锥与当年的喷口位置，区分熔岩喷射形成的堆积物和湖内积存的熔岩。它把“熔岩喷出来”和“熔岩最后停在哪里”这两个过程同时展示出来。[10][11]",
+        "在 Nāhuku，关注管道顶壁与内部形状：曾经在这里流动的熔岩怎样结壳、保温并继续输送，流尽以后为何留下空洞。它约500年的年龄，指向现代照片出现以前的建造阶段。[14]",
+        "Maunaulu 一带保留着1969至1974年的流场和旧喷口。熔岩绕树干凝固，树木烧毁后留下树模；这些痕迹与 Maunaulu 的低缓盾体，有助于辨认熔岩与原有森林相遇的过程。南坡断崖则展示另一个尺度：这座宽缓的火山体，也在被断层和重力慢慢改写。[6][12]",
+        "这些是地貌阅读提示，开放区域和步道状态需要以 NPS 当天公告为准。Pele 的传统也不只是给景点添加故事：对许多夏威夷原住民而言，这里是有生命、有历史关系的土地。认识火山的物理过程，与尊重这种关系，可以在同一次观察中并存。[4]"
+      ],
+      "takeaway": "一次步行，可以穿过几百年；一个火口，可以容纳几个时代。"
+    },
+    {
+      "id": "future",
+      "number": "14",
+      "title": "未来由哪些变化决定",
+      "kicker": "WHAT WE CAN AND CANNOT KNOW",
+      "layout": "future",
+      "paragraphs": [
+        "地质记录让人有理由预期 Kīlauea 还会经历新的通道转移、熔岩累积和山顶形变。它也证明，爆炸主导阶段曾经存在。可是，历史给出的相似过程，不能直接给出未来某年的事件清单。[1][7][26]",
+        "最值得追踪的，是深部供浆能否持续、浅部储库压力如何变化、裂谷是否发生新的侵入、南坡应力如何调整，以及气体和地下水在具体事件中的作用。这些变量并不同步：岩浆增多未必马上到达地表，地表喷发也未必消除全部地下压力。[5][25]",
+        "当前研究仍难以完全确定各储浆区的形状与连接，古代个别爆炸的驱动机制也有空白。2018年的塌陷模型与2024年的挥发分研究，说明新资料仍能改变熟悉的解释。这些尚未解决的问题，也解释了为何火山监测需要持续更新，而不能一次给出永久答案。[7][8][18]",
+        "Kīlauea 最有力量的地方，在于它把通常藏在漫长地质时间里的过程，压缩成了人能目睹、测量并记住的变化。几十万年的建山史、数百年的喷发阶段、几小时的压力释放，在同一片土地上相遇。今天的黑色地面和巨大的火口，都是过程暂时留下的形状。"
+      ],
+      "takeaway": "读懂变化的条件，比为下一次喷发编一个日期更有用。"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Geology and History of Kīlauea",
+      "publisher": "USGS HVO",
+      "date": "2023-11-29；历史总览",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/geology-and-history-kilauea"
+    },
+    {
+      "id": 2,
+      "title": "Volcanoes · Hawaiian hot spot",
+      "publisher": "NPS",
+      "date": "2021-02-01",
+      "url": "https://www.nps.gov/havo/learn/nature/volcanoes.htm"
+    },
+    {
+      "id": 3,
+      "title": "Lava",
+      "publisher": "NPS",
+      "date": "2023-12-06",
+      "url": "https://www.nps.gov/havo/learn/nature/lava.htm"
+    },
+    {
+      "id": 4,
+      "title": "Kīlauea",
+      "publisher": "NPS",
+      "date": "2026-04-23",
+      "url": "https://www.nps.gov/havo/learn/nature/kilauea.htm"
+    },
+    {
+      "id": 5,
+      "title": "Volcano Watch: Where is magma stored in Kīlauea?",
+      "publisher": "USGS HVO",
+      "date": "2024-01-11",
+      "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-where-magma-stored-kilauea"
+    },
+    {
+      "id": 6,
+      "title": "Volcano Watch: Volcano slides are often the cause of strong earthquakes",
+      "publisher": "USGS HVO",
+      "date": "1992-06-05；仅采用侧翼运动机制",
+      "url": "https://www.usgs.gov/news/volcano-watch-volcano-slides-are-often-cause-strong-earthquakes"
+    },
+    {
+      "id": 7,
+      "title": "Insights into magma storage depths and eruption controls...",
+      "publisher": "Lerner等 / EPSL",
+      "date": "2024；DOI: 10.1016/j.epsl.2024.118579",
+      "url": "https://www.usgs.gov/publications/insights-magma-storage-depths-and-eruption-controls-kilauea-volcano-during-explosive"
+    },
+    {
+      "id": 8,
+      "title": "Volcano Watch: 1790 was a bad year at Kīlauea",
+      "publisher": "USGS HVO",
+      "date": "2021-08-12",
+      "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-1790-was-bad-year-kilauea"
+    },
+    {
+      "id": 9,
+      "title": "The May 1924 Explosive Eruption of Kīlauea",
+      "publisher": "USGS HVO",
+      "date": "历史专页",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/may-1924-explosive-eruption-kilauea"
+    },
+    {
+      "id": 10,
+      "title": "1959 Kīlauea Iki Eruption",
+      "publisher": "USGS HVO",
+      "date": "2023-11-19",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/1959-kilauea-iki-eruption"
+    },
+    {
+      "id": 11,
+      "title": "Kīlauea Iki",
+      "publisher": "NPS",
+      "date": "2025-12-24",
+      "url": "https://www.nps.gov/havo/planyourvisit/hike_day_kilaueaiki.htm"
+    },
+    {
+      "id": 12,
+      "title": "Maunaulu / Puʻuhuluhulu；1960 Kapoho；1969–1974 Maunaulu",
+      "publisher": "NPS / USGS HVO",
+      "date": "2021-09-30；历史专页",
+      "url": "https://www.nps.gov/havo/planyourvisit/hike_day_puuhuluhulu.htm",
+      "extra": [
+        "https://www.usgs.gov/volcanoes/kilauea/science/1960-kapoho-eruption-provided-lesson-kilauea-behavior",
+        "https://www.usgs.gov/volcanoes/kilauea/science/1969-1974-maunaulu-eruption"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "The Puʻu ʻŌʻō Eruption Lasted 35 Years",
+      "publisher": "USGS HVO",
+      "date": "2023-11-22",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/puuoo-eruption-lasted-35-years"
+    },
+    {
+      "id": 14,
+      "title": "Nāhuku；Lava Tubes",
+      "publisher": "NPS",
+      "date": "2026-08-06；2026-04-20",
+      "url": "https://www.nps.gov/havo/planyourvisit/day-hike-nahuku.htm",
+      "extra": "https://www.nps.gov/havo/learn/nature/lava-tubes.htm"
+    },
+    {
+      "id": 15,
+      "title": "Chronology of Kīlauea's summit eruption, 2008–2018",
+      "publisher": "USGS HVO",
+      "date": "2023-11-23",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/chronology-kilaueas-summit-eruption-2008-2018"
+    },
+    {
+      "id": 16,
+      "title": "2018 lower East Rift Zone Eruption and Summit Collapse",
+      "publisher": "USGS HVO",
+      "date": "2023-11-24",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/2018-lower-east-rift-zone-eruption-and-summit-collapse-kilauea"
+    },
+    {
+      "id": 17,
+      "title": "The cascading origin of the 2018 Kīlauea eruption...",
+      "publisher": "Patrick等 / Nature Communications",
+      "date": "2020；DOI: 10.1038/s41467-020-19190-1",
+      "url": "https://www.usgs.gov/publications/cascading-origin-2018-kilauea-eruption-and-implications-future-forecasting"
+    },
+    {
+      "id": 18,
+      "title": "Explosive 2018 eruptions... collapse-induced stomp-rocket mechanism",
+      "publisher": "Crozier等 / Nature Geoscience",
+      "date": "2024；DOI: 10.1038/s41561-024-01442-0",
+      "url": "https://www.usgs.gov/publications/explosive-2018-eruptions-kilauea-driven-a-collapse-induced-stomp-rocket-mechanism"
+    },
+    {
+      "id": 19,
+      "title": "How volcanoes form",
+      "publisher": "British Geological Survey",
+      "date": "地幔部分熔融的基础机制",
+      "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/how-volcanoes-form-2/"
+    },
+    {
+      "id": 20,
+      "title": "2019–2020 Summit Water at Kīlauea",
+      "publisher": "USGS HVO",
+      "date": "2023-11-25",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/2019-2020-summit-water-kilauea"
+    },
+    {
+      "id": 21,
+      "title": "December 2020–September 2023 Summit Eruptions",
+      "publisher": "USGS HVO",
+      "date": "2023-11-26",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/december-2020-september-2023-kilauea-summit-eruptions"
+    },
+    {
+      "id": 22,
+      "title": "June 2024 Southwest Rift Zone Eruption",
+      "publisher": "USGS HVO",
+      "date": "2024-06-27",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/june-2024-kilauea-southwest-rift-zone-eruption"
+    },
+    {
+      "id": 23,
+      "title": "September 2024 Nāpau Eruption",
+      "publisher": "USGS HVO",
+      "date": "2024-11-21",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/september-2024-napau-eruption"
+    },
+    {
+      "id": 24,
+      "title": "Eruption Information",
+      "publisher": "USGS HVO",
+      "date": "2024-12-23起；动态表已核至2026-09",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information"
+    },
+    {
+      "id": 25,
+      "title": "Volcano Watch: An intrusion during an eruption at the summit of Kīlauea",
+      "publisher": "USGS HVO",
+      "date": "2026-10-01",
+      "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-intrusion-during-eruption-summit-kilauea"
+    },
+    {
+      "id": 26,
+      "title": "Kīlauea Daily Update",
+      "publisher": "USGS HVO",
+      "date": "2026-10-03 08:50 HST",
+      "url": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
+    },
+    {
+      "id": 27,
+      "title": "Hawaii’s Kīlauea Volcano Just Opened Up 6 New Vents",
+      "publisher": "Astrum Earth / YouTube Shorts",
+      "date": "2026-10-02；98秒；二手科普剪辑",
+      "url": "https://www.youtube.com/shorts/Cq606VkcqIA"
+    },
+    {
+      "id": 28,
+      "title": "August 25, 2026: Episode 54 lava fountaining from B1cam",
+      "publisher": "USGS HVO",
+      "date": "2026-08-25；45秒缩时",
+      "url": "https://www.usgs.gov/media/videos/august-25-2026-timelapse-video-kilauea-episode-54-lava-fountaining-b1cam"
+    },
+    {
+      "id": 29,
+      "title": "Two hundred years of written observations of Kīlauea’s summit activity",
+      "publisher": "USGS HVO",
+      "date": "2023-07-13",
+      "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-two-hundred-years-written-observations-kilaueas-summit"
+    },
+    {
+      "id": 30,
+      "title": "Kīlauea Iki Trail Guide",
+      "publisher": "NPS / Hawaiʻi Pacific Parks Association",
+      "date": "2013；钻孔冷却与蒸汽机制",
+      "url": "https://www.nps.gov/havo/planyourvisit/upload/kilauea-iki-trail-guide-2013.pdf"
+    },
+    {
+      "id": 31,
+      "title": "Hawaiian oral tradition describes 400 years of volcanic activity at Kilauea",
+      "publisher": "Swanson / JVGR；USGS研究摘要",
+      "date": "2008；DOI: 10.1016/j.jvolgeores.2008.01.033",
+      "url": "https://www.usgs.gov/publications/hawaiian-oral-tradition-describes-400-years-volcanic-activity-kilauea"
+    },
+    {
+      "id": 32,
+      "title": "New summit vents and lava flows September 14–16；Photo & Video Chronology",
+      "publisher": "USGS HVO",
+      "date": "2026-09-23修订地图；2026-09-15现场记录",
+      "url": "https://www.usgs.gov/media/images/september-23-2026-new-kilauea-summit-vents-and-lava-flows-september-14-16",
+      "extra": "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-new-fissures-halemaumau-kilauea-summit"
+    }
+  ],
+  "method": "本文以 USGS/HVO、NPS 及研究论文的公开摘要为主要依据，分别说明历史年代、实测现象、模型解释与未来的不确定性。经典的供浆—破火山口解释，与2024年的挥发分及塌陷驱动研究相互对照。论文引用限于已核验的公开摘要，不代表逐篇阅读全文。资料组织参考 Karpathy 的 LLM Wiki（2026-04-04），并以图像、交互示意与视频辅助阅读。",
+  "karpathy_url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+  "numeric_notes": [
+    "21万–28万年与15.5万年为地质估计，不是精确生日。",
+    "2018年的0.8 km³为塌陷体积，1.5 km³为下东裂谷喷出熔岩估算，口径不同。",
+    "2020–2023五次体积相加：41+110.8+16.5+15.9+18.6=202.8百万m³，约0.203 km³；除以0.8约为25%。这是本报告计算，未延伸至2026。",
+    "古代爆炸期时间边界因沉积层、测年和分期方法而略有差别；图中的1000、1500、1800为近似阶段界线。",
+    "当前活动快照止于2026-10-03 08:50 HST，不能视为之后或旅行当天的保证。",
+    "视频单位换算：100,000,000美制加仑×0.003785411784=378,541.1784 m³；35英亩×0.40468564224=14.164 ha；均与官方取整估计一致。"
+  ],
+  "video_inspection": "伴读短片的公开元数据已核验；取证检查了覆盖0至98秒、约每秒一帧的99个预览画面及画面字幕，未取得连续音轨或完整字幕。科学数值与 USGS 一手记录对照核验，各剪辑镜头的拍摄日期和来源并未全部查明。"
+}
