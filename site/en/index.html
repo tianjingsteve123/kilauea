@@ -59,9 +59,9 @@ html[lang=en]{scroll-behavior:auto}
 .field-copy>p:last-child{margin-bottom:0}
 .field-photo,.field-player{margin:0;min-width:0}
 .field-photo figcaption{display:block;font-size:12px}
-.field-pair,.field-clips{display:grid;gap:18px;margin:22px 0 32px}
-.field-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
-.field-clips{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:0}
+.field-pair,.field-clips{display:grid;gap:18px}
+.field-pair{grid-template-columns:repeat(2,minmax(0,1fr));margin:22px 0 32px}
+.field-clips{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr));scroll-margin-top:20px}
 .field-player video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#141918}
 .field-player figcaption{margin-top:9px;color:var(--muted);font:12px/1.55 Arial,sans-serif}
 .field-player figcaption strong{display:block;margin-bottom:3px;color:var(--ink);font-size:13px}
@@ -76,7 +76,7 @@ html[lang=en]{scroll-behavior:auto}
 @media(max-width:760px){
   .hero-credit{margin-top:16px;font-size:12px}
   .field-feature{margin:22px 0 28px}
-  .field-clips{grid-template-columns:1fr;gap:24px}
+  .field-clips{grid-template-columns:1fr;gap:24px;margin-top:26px}
   .field-pair{gap:12px}
   .field-player figcaption{font-size:12px}
 }
@@ -90,13 +90,13 @@ html[lang=en]{scroll-behavior:auto}
     <div class="chapter-content"><div class="body-copy field-copy"><p>From farther back, the plume was the easiest thing to pick out. At ground level, the details were smaller. The dark lava had split into broad plates, and little plants had found a foothold in the cracks. Walking across solidified lava gave me a sense of how much ground an eruption can make.</p><figure class="photo field-photo"><img src="../assets/trip/kilauea-plume.jpg" width="1280" height="960" alt="A white plume rising over dark volcanic ground at Kīlauea beneath a gray sky" loading="lazy" decoding="async">
     <figcaption>A white plume rising over the dark volcanic landscape.</figcaption></figure><div class="field-pair"><figure class="photo field-photo"><img src="../assets/trip/kilauea-lava-walk.jpg" width="1706" height="1279" alt="My wife on dark volcanic rock with mist and crater walls behind her" loading="lazy" decoding="async">
     <figcaption>My wife on the solidified lava, with mist across the basin.</figcaption></figure><figure class="photo field-photo"><img src="../assets/trip/kilauea-mist.jpg" width="1280" height="960" alt="Muted sun behind a layer of mist over black lava with stone trail markers" loading="lazy" decoding="async">
-    <figcaption>Low light across the lava floor. Small plants are visible in the cracks.</figcaption></figure></div><p>The July eruption photograph at the top of this article comes from the Hawaiian Volcano Observatory. The photographs and three short clips here are ours, from the October visit. They show the plume, the crater landscape, and the change in visibility as clouds moved through.</p><div class="field-clips"><figure class="field-player">
-    <video controls playsinline preload="none" width="568" height="320" poster="../assets/trip/kilauea-caldera-pan-poster.jpg" aria-label="Across the caldera"><source src="../assets/trip/kilauea-caldera-pan.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="../assets/trip/kilauea-caldera-pan.vtt"><a href="../assets/trip/kilauea-caldera-pan.mp4">Open the video</a></video>
+    <figcaption>Low light across the lava floor. Small plants are visible in the cracks.</figcaption></figure></div><p>The July eruption photograph at the top of this article comes from the Hawaiian Volcano Observatory. The photographs and three short clips here are ours, from the October visit. They show the plume, the crater landscape, and the change in visibility as clouds moved through.</p></div><div class="field-clips" id="kilauea-clips"><figure class="field-player">
+    <video controls playsinline preload="none" data-trip-preview width="568" height="320" poster="../assets/trip/kilauea-caldera-pan-poster.jpg" aria-label="Across the caldera"><source src="../assets/trip/kilauea-caldera-pan.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="../assets/trip/kilauea-caldera-pan.vtt"><a href="../assets/trip/kilauea-caldera-pan.mp4">Open the video</a></video>
     <figcaption><strong>Across the caldera</strong><span>A pan from the white plume across the caldera floor.</span></figcaption></figure><figure class="field-player">
-    <video controls playsinline preload="none" width="568" height="320" poster="../assets/trip/kilauea-vent-plume-poster.jpg" aria-label="The plume up close"><source src="../assets/trip/kilauea-vent-plume.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="../assets/trip/kilauea-vent-plume.vtt"><a href="../assets/trip/kilauea-vent-plume.mp4">Open the video</a></video>
+    <video controls playsinline preload="none" data-trip-preview width="568" height="320" poster="../assets/trip/kilauea-vent-plume-poster.jpg" aria-label="The plume up close"><source src="../assets/trip/kilauea-vent-plume.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="../assets/trip/kilauea-vent-plume.vtt"><a href="../assets/trip/kilauea-vent-plume.mp4">Open the video</a></video>
     <figcaption><strong>The plume up close</strong><span>A closer view of the white plume against the dark rock.</span></figcaption></figure><figure class="field-player">
-    <video controls playsinline preload="none" width="568" height="320" poster="../assets/trip/kilauea-caldera-under-clouds-poster.jpg" aria-label="Clouds over the rim"><source src="../assets/trip/kilauea-caldera-under-clouds.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="../assets/trip/kilauea-caldera-under-clouds.vtt"><a href="../assets/trip/kilauea-caldera-under-clouds.mp4">Open the video</a></video>
-    <figcaption><strong>Clouds over the rim</strong><span>A wide view from the rim under low, broken clouds.</span></figcaption></figure></div></div></div></section><section class="chapter" id="chapter-times" aria-labelledby="heading-times">
+    <video controls playsinline preload="none" data-trip-preview width="568" height="320" poster="../assets/trip/kilauea-caldera-under-clouds-poster.jpg" aria-label="Clouds over the rim"><source src="../assets/trip/kilauea-caldera-under-clouds.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="../assets/trip/kilauea-caldera-under-clouds.vtt"><a href="../assets/trip/kilauea-caldera-under-clouds.mp4">Open the video</a></video>
+    <figcaption><strong>Clouds over the rim</strong><span>A wide view from the rim under low, broken clouds.</span></figcaption></figure></div></div></section><section class="chapter" id="chapter-times" aria-labelledby="heading-times">
     <header class="chapter-head"><div class="chapter-label"><b>01</b>Time and the surface</div><h2 id="heading-times">One Mountain, Three Clocks</h2></header>
     <div class="chapter-content"><aside class="chapter-aside"><div class="margin-note">A young surface covers a much older volcano.</div><figure class="photo side-photo">
       <img src="../assets/youngmap.png" width="921" height="957" alt="Red marks lava erupted on the Island of Hawaiʻi over roughly the past 1,000 years, including lava from other volcanoes. About 90% of Kīlauea’s surface in the southeastern part of the island is covered by lava from this period." loading="lazy" decoding="async">
@@ -224,7 +224,23 @@ function updateProgress(){const height=document.documentElement.scrollHeight-inn
 addEventListener('scroll',updateProgress,{passive:true});addEventListener('resize',updateProgress);updateProgress();
 document.querySelectorAll('.toc-menu a').forEach(link=>link.addEventListener('click',()=>document.querySelector('.toc').open=false));
 document.addEventListener('keydown',event=>{if(event.key==='Escape')document.querySelector('.toc').open=false;});
-</script><script>const englishOnly = new Set(["#field-visit", "#trip-route", "#maunakea", "#maunakea-film", "#source-33", "#source-34", "#source-35", "#source-36", "#source-37", "#source-38", "#source-39", "#source-40", "#source-41", "#source-42"]);
+
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  const previewObserver = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting || entry.intersectionRatio < 0.5) continue;
+      const video = entry.target;
+      previewObserver.unobserve(video);
+      if (reducedMotion.matches || !video.paused || video.currentTime > 0 || video.ended) continue;
+      // Browsers allow viewport-triggered playback with audio muted.
+      video.muted = true;
+      video.play().catch(() => {});
+    }
+  }, {threshold: 0.5});
+  document.querySelectorAll('[data-trip-preview]').forEach(video => previewObserver.observe(video));
+}
+</script><script>const englishOnly = new Set(["#field-visit", "#trip-route", "#maunakea", "#kilauea-clips", "#maunakea-film", "#source-33", "#source-34", "#source-35", "#source-36", "#source-37", "#source-38", "#source-39", "#source-40", "#source-41", "#source-42"]);
 function syncLanguageLink() {
   const fragment = englishOnly.has(location.hash) ? '' : location.hash;
   document.querySelectorAll('[data-language-link]').forEach(link => {link.href = '../' + fragment;});

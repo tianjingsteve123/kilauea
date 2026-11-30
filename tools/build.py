@@ -311,9 +311,10 @@ def trip_video(item):
     feature = item.get('id')
     classes = 'field-player field-feature' if feature else 'field-player'
     anchor = f' id="{e(feature)}"' if feature else ''
+    preview = '' if feature else ' data-trip-preview'
     captions = f'<track kind="captions" srclang="en" label="English" src="{path}.vtt">'
     return f'''<figure class="{classes}"{anchor}>
-    <video controls playsinline preload="none" width="{item['width']}" height="{item['height']}" poster="{path}-poster.jpg" aria-label="{e(item['title'])}"><source src="{path}.mp4" type="video/mp4">{captions}<a href="{path}.mp4">Open the video</a></video>
+    <video controls playsinline preload="none"{preview} width="{item['width']}" height="{item['height']}" poster="{path}-poster.jpg" aria-label="{e(item['title'])}"><source src="{path}.mp4" type="video/mp4">{captions}<a href="{path}.mp4">Open the video</a></video>
     <figcaption><strong>{e(item['title'])}</strong><span>{e(item['description'])}</span></figcaption></figure>'''
 
 
@@ -321,8 +322,8 @@ def render_field_notes():
     visit = FIELD_NOTES['visit']
     main_photo, *more_photos = map(trip_photo, visit['photos'])
     photos = '<div class="field-pair">' + ''.join(more_photos) + '</div>'
-    clips = '<div class="field-clips">' + ''.join(map(trip_video, visit['videos'])) + '</div>'
-    visit_body = field_paragraphs(visit['paragraphs'][:1]) + main_photo + photos + field_paragraphs(visit['paragraphs'][1:]) + clips
+    clips = '<div class="field-clips" id="kilauea-clips">' + ''.join(map(trip_video, visit['videos'])) + '</div>'
+    visit_body = field_paragraphs(visit['paragraphs'][:1]) + main_photo + photos + field_paragraphs(visit['paragraphs'][1:])
 
     route = FIELD_NOTES['route']
     stops = ''.join(f'<li><h3>{e(stop["place"])}</h3><p>{e(stop["detail"])}</p></li>' for stop in route['stops'])
@@ -336,7 +337,7 @@ def render_field_notes():
     film_body += f'<div class="body-copy field-copy"><h3>{e(maunakea["history_title"])}</h3>{field_paragraphs(maunakea["paragraphs"])}</div>'
 
     return (
-        field_section(visit, f'<div class="body-copy field-copy">{visit_body}</div>'),
+        field_section(visit, f'<div class="body-copy field-copy">{visit_body}</div>' + clips),
         field_section(route, f'<div class="body-copy field-copy">{route_body}</div>') + field_section(maunakea, film_body),
     )
 
@@ -376,6 +377,24 @@ document.querySelectorAll('.toc-menu a').forEach(link=>link.addEventListener('cl
 document.addEventListener('keydown',event=>{if(event.key==='Escape')document.querySelector('.toc').open=false;});
 """
 
+TRIP_PREVIEW_JS = r"""
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  const previewObserver = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting || entry.intersectionRatio < 0.5) continue;
+      const video = entry.target;
+      previewObserver.unobserve(video);
+      if (reducedMotion.matches || !video.paused || video.currentTime > 0 || video.ended) continue;
+      // Browsers allow viewport-triggered playback with audio muted.
+      video.muted = true;
+      video.play().catch(() => {});
+    }
+  }, {threshold: 0.5});
+  document.querySelectorAll('[data-trip-preview]').forEach(video => previewObserver.observe(video));
+}
+"""
+
 
 ENGLISH_CSS = r"""
 html[lang=en] .brand{font-family:Georgia,serif;font-size:15px;letter-spacing:.01em}
@@ -412,9 +431,9 @@ html[lang=en]{scroll-behavior:auto}
 .field-copy>p:last-child{margin-bottom:0}
 .field-photo,.field-player{margin:0;min-width:0}
 .field-photo figcaption{display:block;font-size:12px}
-.field-pair,.field-clips{display:grid;gap:18px;margin:22px 0 32px}
-.field-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
-.field-clips{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:0}
+.field-pair,.field-clips{display:grid;gap:18px}
+.field-pair{grid-template-columns:repeat(2,minmax(0,1fr));margin:22px 0 32px}
+.field-clips{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr));scroll-margin-top:20px}
 .field-player video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#141918}
 .field-player figcaption{margin-top:9px;color:var(--muted);font:12px/1.55 Arial,sans-serif}
 .field-player figcaption strong{display:block;margin-bottom:3px;color:var(--ink);font-size:13px}
@@ -429,7 +448,7 @@ html[lang=en]{scroll-behavior:auto}
 @media(max-width:760px){
   .hero-credit{margin-top:16px;font-size:12px}
   .field-feature{margin:22px 0 28px}
-  .field-clips{grid-template-columns:1fr;gap:24px}
+  .field-clips{grid-template-columns:1fr;gap:24px;margin-top:26px}
   .field-pair{gap:12px}
   .field-player figcaption{font-size:12px}
 }
@@ -468,6 +487,7 @@ def enhance(output, hero_data):
     preserve_hash = "document.querySelectorAll('[data-language-link]').forEach(a=>{a.href=a.getAttribute('href')+location.hash;});addEventListener('hashchange',()=>document.querySelectorAll('[data-language-link]').forEach(a=>{a.href='" + switch_url + "'+location.hash;}));"
     if FIELD_NOTES:
         english_only = [FIELD_NOTES[key]['id'] for key in ('visit', 'route', 'maunakea')]
+        english_only.append('kilauea-clips')
         english_only.append(FIELD_NOTES['maunakea']['film']['id'])
         english_only.extend('source-' + str(source['id']) for source in FIELD_NOTES['sources'])
         preserve_hash = f'''const englishOnly = new Set({json.dumps(['#' + fragment for fragment in english_only])});
@@ -520,6 +540,8 @@ def build():
             all_chapters.append(photo("moon-cover", "wide-photo"))
     footer_statement = REPORT["sections"][-1]["takeaway"]
     script = tr(JS).replace("STEP_JSON", json.dumps(STEP_DATA, ensure_ascii=False))
+    if FIELD_NOTES:
+        script += TRIP_PREVIEW_JS
     output = f'''<!doctype html><html lang="{"en" if LANG == "en" else "zh-CN"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Kīlauea · {e(REPORT['subtitle'])}</title><meta name="description" content="{e(REPORT['deck'])}"><style>{CSS}</style></head><body id="top">
     <a href="#reading" class="skip">跳至正文</a><div class="progress" aria-hidden="true"></div>
     <header class="topbar"><a class="brand" href="#top"><em>Kīlauea</em>自然史 · 夏威夷</a><nav class="top-actions" aria-label="阅读导航"><a href="#sources">资料与来源</a><details class="toc"><summary>章节目录</summary><div class="toc-menu">{toc}<a href="#sources"><b>注</b>资料、时间与解释边界</a></div></details></nav></header>
