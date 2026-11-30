@@ -21,6 +21,7 @@ LANG = parser.parse_args().lang
 ASSET_PREFIX = '../assets/' if LANG == 'en' else 'assets/'
 OUT = BASE / 'site' / ('en/index.html' if LANG == 'en' else 'index.html')
 REPORT = json.loads((BASE / f'data/report.{LANG}.json').read_text(encoding='utf-8'))
+FIELD_NOTES = json.loads((BASE / 'data/field-notes.en.json').read_text(encoding='utf-8')) if LANG == 'en' else None
 MODERN = json.loads((BASE / 'data/video.json').read_text(encoding='utf-8'))
 MEDIA = json.loads((BASE / f'data/media.{LANG}.json').read_text(encoding='utf-8'))
 UI = json.loads((BASE / f'data/ui.{LANG}.json').read_text(encoding='utf-8'))
@@ -260,7 +261,7 @@ def chapter(section):
 
 def sources():
     source_items = []
-    for item in REPORT["sources"]:
+    for item in article_sources():
         extras = item.get("extra", [])
         if isinstance(extras, str):
             extras = [extras]
@@ -279,6 +280,75 @@ def sources():
     method = method.replace(tr("Karpathy 的 LLM Wiki"), f'<a href="{e(REPORT.get("karpathy_url", ""))}" target="_blank" rel="noopener noreferrer">{tr("Karpathy 的 LLM Wiki")}</a>')
     return f'''<section class="sources" id="sources"><h2>资料、时间与解释边界</h2><p class="sources-method">{method}</p>
     <details class="number-notes"><summary>数字口径与图示说明</summary><ul>{numeric}</ul></details><ol class="source-list">{''.join(source_items)}</ol></section>'''
+
+
+def article_sources():
+    return REPORT['sources'] + (FIELD_NOTES['sources'] if FIELD_NOTES else [])
+
+
+def field_paragraphs(paragraphs):
+    return ''.join(f'<p>{cited(paragraph)}</p>' for paragraph in paragraphs)
+
+
+def field_section(note, content):
+    sid = e(note['id'])
+    return f'''<section class="chapter field-note" id="{sid}" aria-labelledby="heading-{sid}">
+    <header class="chapter-head"><div class="chapter-label">{e(note['label'])}</div><h2 id="heading-{sid}">{e(note['title'])}</h2></header>
+    <div class="chapter-content">{content}</div></section>'''
+
+
+def trip_photo(item):
+    file = item['file']
+    with Image.open(BASE / 'site' / 'assets' / 'trip' / file) as image:
+        width, height = image.size
+    return f'''<figure class="photo field-photo"><img src="{ASSET_PREFIX}trip/{e(file)}" width="{width}" height="{height}" alt="{e(item['alt'])}" loading="lazy" decoding="async">
+    <figcaption>{e(item['caption'])}</figcaption></figure>'''
+
+
+def trip_video(item):
+    stem = item['file']
+    path = ASSET_PREFIX + 'trip/' + e(stem)
+    feature = item.get('id')
+    classes = 'field-player field-feature' if feature else 'field-player'
+    anchor = f' id="{e(feature)}"' if feature else ''
+    captions = f'<track kind="captions" srclang="en" label="English" src="{path}.vtt">'
+    return f'''<figure class="{classes}"{anchor}>
+    <video controls playsinline preload="none" width="{item['width']}" height="{item['height']}" poster="{path}-poster.jpg" aria-label="{e(item['title'])}"><source src="{path}.mp4" type="video/mp4">{captions}<a href="{path}.mp4">Open the video</a></video>
+    <figcaption><strong>{e(item['title'])}</strong><span>{e(item['description'])}</span></figcaption></figure>'''
+
+
+def render_field_notes():
+    visit = FIELD_NOTES['visit']
+    main_photo, *more_photos = map(trip_photo, visit['photos'])
+    photos = '<div class="field-pair">' + ''.join(more_photos) + '</div>'
+    clips = '<div class="field-clips">' + ''.join(map(trip_video, visit['videos'])) + '</div>'
+    visit_body = field_paragraphs(visit['paragraphs'][:1]) + main_photo + photos + field_paragraphs(visit['paragraphs'][1:]) + clips
+
+    route = FIELD_NOTES['route']
+    stops = ''.join(f'<li><h3>{e(stop["place"])}</h3><p>{e(stop["detail"])}</p></li>' for stop in route['stops'])
+    links = ''.join(f'<a href="{e(link["url"])}">{e(link["title"])} ↗</a>' for link in route['links'])
+    route_body = field_paragraphs(route['paragraphs']) + f'<ol class="route-stops">{stops}</ol>'
+    route_body += field_paragraphs([route['closing']]) + f'<div class="field-links">{links}</div>'
+
+    maunakea = FIELD_NOTES['maunakea']
+    film_body = f'<div class="body-copy field-copy">{field_paragraphs([maunakea["opening"]])}</div>'
+    film_body += trip_video(maunakea['film'])
+    film_body += f'<div class="body-copy field-copy"><h3>{e(maunakea["history_title"])}</h3>{field_paragraphs(maunakea["paragraphs"])}</div>'
+
+    return (
+        field_section(visit, f'<div class="body-copy field-copy">{visit_body}</div>'),
+        field_section(route, f'<div class="body-copy field-copy">{route_body}</div>') + field_section(maunakea, film_body),
+    )
+
+
+def field_text():
+    visit, route, maunakea = (FIELD_NOTES[k] for k in ('visit', 'route', 'maunakea'))
+    visit_parts = [visit['title'], '', *visit['paragraphs'], '']
+    route_parts = [route['title'], '', *route['paragraphs'], '']
+    route_parts.extend(stop['place'] + '\n' + stop['detail'] for stop in route['stops'])
+    route_parts.extend(['', route['closing'], *[link['url'] for link in route['links']], ''])
+    maunakea_parts = [maunakea['title'], '', maunakea['opening'], '', maunakea['film']['description'], '', maunakea['history_title'], '', '\n\n'.join(maunakea['paragraphs']), '']
+    return visit_parts, route_parts + maunakea_parts
 
 
 JS = r"""
@@ -331,6 +401,41 @@ html[lang=en] .cross-section text{font-family:Arial,sans-serif;font-size:20px}
 @media(max-width:760px){.timeline-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.topbar{padding:0 16px}.top-actions{gap:13px}.brand-label{display:none}.language-switch{font-size:11px;gap:1px}.language-switch a,.language-switch span{padding:5px}.hero-bottom>div{max-width:245px}.hero-scroll{white-space:normal}.hero-bottom{align-items:flex-end}.hero .eyebrow{line-height:1.7;max-width:285px}.hero-inner{padding-top:49px}html[lang=en] .hero{min-height:820px}html[lang=en] .hero h2{font-size:34px;max-width:320px;line-height:1.2}html[lang=en] .hero-deck{font-size:16px;line-height:1.6;max-width:300px}html[lang=en] .body-copy>p{font-size:18px;line-height:1.8}html[lang=en] .opening p{font-size:23px;line-height:1.65}html[lang=en] .chapter-label b{display:inline}html[lang=en] .cross-section text{font-size:30px}html[lang=en] .step-description{min-height:221px}html[lang=en] .chapter-head h2{font-size:30px}html[lang=en] .mechanism-head h3{font-size:21px}html[lang=en] .step-buttons button{font-size:10px;min-height:78px}.publication{gap:10px}}
 """
 
+FIELD_CSS = r"""
+html[lang=en]{scroll-behavior:auto}
+.hero-credit{margin:18px 0 0;max-width:34ch;color:#f5ebda;font:13px/1.55 Arial,sans-serif}
+.hero-film-link{display:inline-block;margin-top:16px;color:#f5ebda;font:13px/1.55 Arial,sans-serif;text-underline-offset:4px}
+.field-nav{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:22px;font:14px/1.5 Arial,sans-serif}
+.field-nav a,.field-links a{text-underline-offset:4px}
+.field-note .chapter-content{row-gap:28px}
+.field-copy{grid-column:-2/-1}
+.field-copy>p:last-child{margin-bottom:0}
+.field-photo,.field-player{margin:0;min-width:0}
+.field-photo figcaption{display:block;font-size:12px}
+.field-pair,.field-clips{display:grid;gap:18px;margin:22px 0 32px}
+.field-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.field-clips{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:0}
+.field-player video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#141918}
+.field-player figcaption{margin-top:9px;color:var(--muted);font:12px/1.55 Arial,sans-serif}
+.field-player figcaption strong{display:block;margin-bottom:3px;color:var(--ink);font-size:13px}
+.field-feature{grid-column:1/-1;scroll-margin-top:20px}
+.field-feature figcaption{font-size:13px}
+.field-feature figcaption strong{font:22px/1.35 Georgia,serif}
+.field-copy h3{font:400 28px/1.25 Georgia,serif;margin:0 0 18px}
+.route-stops{list-style:none;padding:0;margin:22px 0 27px;border-top:1px solid var(--line)}
+.route-stops li{padding:15px 0;border-bottom:1px solid var(--line)}
+.route-stops h3{font:400 21px/1.25 Georgia,serif;margin:0 0 5px}
+.route-stops p{font:15px/1.7 Arial,sans-serif;margin:0;letter-spacing:0}
+@media(max-width:760px){
+  .hero-credit{margin-top:16px;font-size:12px}
+  .field-feature{margin:22px 0 28px}
+  .field-clips{grid-template-columns:1fr;gap:24px}
+  .field-pair{gap:12px}
+  .field-player figcaption{font-size:12px}
+}
+@media print{.field-nav,.field-player video,.hero-film-link{display:none}.field-feature{margin:18px 0}.field-note{break-inside:auto}}
+"""
+
 def enhance(output, hero_data):
     base_url = 'https://tianjingsteve123.github.io/kilauea/'
     canonical = base_url + ('en/' if LANG == 'en' else '')
@@ -344,6 +449,16 @@ def enhance(output, hero_data):
     metadata = f'<link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="zh-CN" href="{base_url}"><link rel="alternate" hreflang="en" href="{base_url}en/"><link rel="alternate" hreflang="x-default" href="{base_url}"><meta property="og:type" content="article"><meta property="og:title" content="{e(REPORT["title"] + ": " + REPORT["subtitle"])}"><meta property="og:description" content="{e(REPORT["deck"])}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{base_url}assets/fountain.jpg"><meta property="og:locale" content="{"en_US" if LANG == "en" else "zh_CN"}"><meta name="twitter:card" content="summary_large_image"><meta name="author" content="tianjingsteve123"><meta name="theme-color" content="#151715"><link rel="icon" href="{ASSET_PREFIX}favicon.svg" type="image/svg+xml">'
     output = output.replace('</head>', metadata + '</head>', 1)
     schema = {'@context': 'https://schema.org', '@type': 'Article', 'headline': REPORT['title'] + ': ' + REPORT['subtitle'], 'description': REPORT['deck'], 'inLanguage': 'en' if LANG == 'en' else 'zh-CN', 'datePublished': '2026-10-03', 'dateModified': '2026-10-03', 'url': canonical, 'image': base_url + 'assets/fountain.jpg', 'author': {'@type': 'Person', 'name': 'tianjingsteve123', 'url': 'https://github.com/tianjingsteve123'}}
+    if FIELD_NOTES:
+        film = FIELD_NOTES['maunakea']['film']
+        film_asset = base_url + 'assets/trip/' + film['file']
+        schema['dateModified'] = FIELD_NOTES['updated']
+        schema['video'] = {
+            '@type': 'VideoObject', 'name': film['title'], 'description': film['description'],
+            'thumbnailUrl': film_asset + '-poster.jpg', 'contentUrl': film_asset + '.mp4',
+            'uploadDate': FIELD_NOTES['updated'], 'duration': film['duration'],
+            'url': canonical + '#' + film['id'],
+        }
     schema_tag = '<script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False).replace('<', '\u003c') + '</script>'
     output = output.replace('</head>', schema_tag + '</head>', 1)
     download = '../kilauea.en.txt' if LANG == 'en' else 'kilauea.zh.txt'
@@ -351,13 +466,32 @@ def enhance(output, hero_data):
     publication = f'<div class="publication"><a href="https://github.com/tianjingsteve123/kilauea" target="_blank" rel="noopener noreferrer">tianjingsteve123 / GitHub ↗</a><a href="{download}" download>{text_label} ↓</a></div>'
     output = output.replace('<footer class="page-footer"><div>', '<footer class="page-footer"><div>' + publication, 1)
     preserve_hash = "document.querySelectorAll('[data-language-link]').forEach(a=>{a.href=a.getAttribute('href')+location.hash;});addEventListener('hashchange',()=>document.querySelectorAll('[data-language-link]').forEach(a=>{a.href='" + switch_url + "'+location.hash;}));"
+    if FIELD_NOTES:
+        english_only = [FIELD_NOTES[key]['id'] for key in ('visit', 'route', 'maunakea')]
+        english_only.append(FIELD_NOTES['maunakea']['film']['id'])
+        english_only.extend('source-' + str(source['id']) for source in FIELD_NOTES['sources'])
+        preserve_hash = f'''const englishOnly = new Set({json.dumps(['#' + fragment for fragment in english_only])});
+function syncLanguageLink() {{
+  const fragment = englishOnly.has(location.hash) ? '' : location.hash;
+  document.querySelectorAll('[data-language-link]').forEach(link => {{link.href = '../' + fragment;}});
+}}
+syncLanguageLink();
+addEventListener('hashchange', syncLanguageLink);'''
     output = output.replace('</body>', '<script>' + preserve_hash + '</script></body>', 1)
     output = output.replace('第08章', '<a href="#chapter-2018">第08章</a>', 1) if LANG == 'zh' else output.replace('Chapter 08', '<a href="#chapter-2018">Chapter 08</a>', 1)
-    text_parts = [REPORT['title'] + ': ' + REPORT['subtitle'], REPORT['deck'], REPORT['asof'], '', REPORT['intro'], '']
+    text_parts = [REPORT['title'] + ': ' + REPORT['subtitle'], REPORT['deck']]
+    if FIELD_NOTES:
+        before_chapters, after_chapters = field_text()
+        text_parts.append(FIELD_NOTES['credit'])
+    text_parts.extend([REPORT['asof'], '', REPORT['intro'], ''])
+    if FIELD_NOTES:
+        text_parts.extend(before_chapters)
     for section in REPORT['sections']:
         text_parts.extend([section['number'] + ' ' + section['title'], '', '\n\n'.join(section['paragraphs']), ''])
+    if FIELD_NOTES:
+        text_parts.extend(after_chapters)
     text_parts.extend(['Sources' if LANG == 'en' else '资料与来源', ''])
-    for source in REPORT['sources']:
+    for source in article_sources():
         text_parts.extend([f'[{source["id"]}] {source["title"]} / {source["publisher"]} / {source["date"]}', source['url'], *source.get('extra', []), ''])
     text_parts.extend(['Research notes' if LANG == 'en' else '研究说明', REPORT['method'], REPORT.get('video_inspection', ''), *REPORT['numeric_notes']])
     (BASE / 'site' / f'kilauea.{LANG}.txt').write_text('\n'.join(text_parts), encoding='utf-8')
@@ -370,6 +504,16 @@ def build():
     toc = "".join(f'<a href="#chapter-{e(s["id"])}"><b>{e(s["number"])}</b>{e(s["title"])}</a>' for s in REPORT["sections"])
     intro = cited(REPORT["intro"])
     all_chapters = []
+    opening_note = closing_notes = field_nav = hero_credit = ''
+    if FIELD_NOTES:
+        opening_note, closing_notes = render_field_notes()
+        credit = e(FIELD_NOTES['credit'])
+        film = FIELD_NOTES['maunakea']['film']
+        hero_credit = f'<p class="hero-credit">{credit}</p><a class="hero-film-link" href="#{e(film["id"])}">Watch {e(film["title"])} ↓</a>'
+        field_nav = '<nav class="field-nav" aria-label="Explore the article"><a href="#field-visit">Our Kīlauea visit</a><a href="#chapter-times">The volcano’s history</a><a href="#trip-route">Our itinerary</a></nav>'
+        visit, route, maunakea = (FIELD_NOTES[key] for key in ('visit', 'route', 'maunakea'))
+        toc = f'<a href="#{e(visit["id"])}">{e(visit["title"])}</a>' + toc
+        toc += ''.join(f'<a href="#{e(note["id"])}">{e(note["title"])}</a>' for note in (route, maunakea))
     for section in REPORT["sections"]:
         all_chapters.append(chapter(section))
         if section["id"] == "feedback":
@@ -379,9 +523,9 @@ def build():
     output = f'''<!doctype html><html lang="{"en" if LANG == "en" else "zh-CN"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Kīlauea · {e(REPORT['subtitle'])}</title><meta name="description" content="{e(REPORT['deck'])}"><style>{CSS}</style></head><body id="top">
     <a href="#reading" class="skip">跳至正文</a><div class="progress" aria-hidden="true"></div>
     <header class="topbar"><a class="brand" href="#top"><em>Kīlauea</em>自然史 · 夏威夷</a><nav class="top-actions" aria-label="阅读导航"><a href="#sources">资料与来源</a><details class="toc"><summary>章节目录</summary><div class="toc-menu">{toc}<a href="#sources"><b>注</b>资料、时间与解释边界</a></div></details></nav></header>
-    <section class="hero" aria-labelledby="title"><img src="{hero_data}" alt="{e(hero['caption'])}" width="{hero_size[0]}" height="{hero_size[1]}" fetchpriority="high"><div class="hero-inner"><div class="eyebrow">夏威夷大岛 · 活火山的生命史</div><h1 id="title">{e(REPORT['title'])}</h1><h2>{e(REPORT['subtitle'])}</h2><p class="hero-deck">{e(REPORT['deck'])}</p></div><div class="hero-bottom"><div>封面：2026年7月28日，第52幕北喷口喷泉。<br><a href="{e(hero['url'])}" target="_blank" rel="noopener noreferrer">USGS / K. Mulliken · 公共领域 ↗</a><br>这是历史喷发图像，不代表当前现场状态。</div><a class="hero-scroll" href="#reading">开始阅读<span>↓</span></a></div></section>
-    <main id="reading"><div class="opening"><p>{intro}</p><div class="meta-line"><span>{e(REPORT['asof'])}</span><span class="pip">●</span><span>{len(REPORT['sections'])}章 · 地质机制 / 历史变迁 / 地貌观察</span></div></div>{''.join(all_chapters)}
-    <section class="epilogue" aria-label="阅读收束"><div class="epilogue-inner"><div class="eyebrow">仍在生成的土地</div><p>{e(footer_statement)}</p></div></section>{sources()}<footer class="page-footer"><div>科学资料以 USGS / HVO、NPS 与所列研究为依据。<br>内嵌图像可离线阅读；在线视频需要网络。</div><a class="backtop" href="#top">回到开头 ↑</a></footer></main><script>{script}</script></body></html>'''
+    <section class="hero" aria-labelledby="title"><img src="{hero_data}" alt="{e(hero['caption'])}" width="{hero_size[0]}" height="{hero_size[1]}" fetchpriority="high"><div class="hero-inner"><div class="eyebrow">夏威夷大岛 · 活火山的生命史</div><h1 id="title">{e(REPORT['title'])}</h1><h2>{e(REPORT['subtitle'])}</h2><p class="hero-deck">{e(REPORT['deck'])}</p>{hero_credit}</div><div class="hero-bottom"><div>封面：2026年7月28日，第52幕北喷口喷泉。<br><a href="{e(hero['url'])}" target="_blank" rel="noopener noreferrer">USGS / K. Mulliken · 公共领域 ↗</a><br>这是历史喷发图像，不代表当前现场状态。</div><a class="hero-scroll" href="#reading">开始阅读<span>↓</span></a></div></section>
+    <main id="reading"><div class="opening"><p>{intro}</p><div class="meta-line"><span>{e(REPORT['asof'])}</span><span class="pip">●</span><span>{len(REPORT['sections'])}章 · 地质机制 / 历史变迁 / 地貌观察</span></div>{field_nav}</div>{opening_note}{''.join(all_chapters)}
+    <section class="epilogue" aria-label="阅读收束"><div class="epilogue-inner"><div class="eyebrow">仍在生成的土地</div><p>{e(footer_statement)}</p></div></section>{closing_notes}{sources()}<footer class="page-footer"><div>科学资料以 USGS / HVO、NPS 与所列研究为依据。<br>内嵌图像可离线阅读；在线视频需要网络。</div><a class="backtop" href="#top">回到开头 ↑</a></footer></main><script>{script}</script></body></html>'''
     output = enhance(localize_markup(output), hero_data)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(output, encoding="utf-8")
@@ -394,5 +538,5 @@ SVG = tr(SVG)
 if LANG == 'en':
     # Short SVG labels fit the same geography without changing its scientific meaning.
     SVG = SVG.replace('>Lower-elevation rift outlet<', '>Lower rift outlet<')
-    CSS += ENGLISH_CSS
+    CSS += ENGLISH_CSS + FIELD_CSS
 build()

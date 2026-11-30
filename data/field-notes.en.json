@@ -1,0 +1,71 @@
+{
+  "credit": "Kīlauea research and English revision by GPT-6.2 Sol.",
+  "updated": "2026-11-30",
+  "visit": {
+    "id": "field-visit",
+    "title": "A Quiet Day at Kīlauea",
+    "label": "Field notes · October 2026",
+    "paragraphs": [
+      "From farther back, the plume was the easiest thing to pick out. At ground level, the details were smaller. The dark lava had split into broad plates, and little plants had found a foothold in the cracks. Walking across solidified lava gave me a sense of how much ground an eruption can make.",
+      "The July eruption photograph at the top of this article comes from the Hawaiian Volcano Observatory. The photographs and three short clips here are ours, from the October visit. They show the plume, the crater landscape, and the change in visibility as clouds moved through."
+    ],
+    "photos": [
+      {"file": "kilauea-plume.jpg", "alt": "A white plume rising over dark volcanic ground at Kīlauea beneath a gray sky", "caption": "A white plume rising over the dark volcanic landscape."},
+      {"file": "kilauea-lava-walk.jpg", "alt": "My wife on dark volcanic rock with mist and crater walls behind her", "caption": "My wife on the solidified lava, with mist across the basin."},
+      {"file": "kilauea-mist.jpg", "alt": "Muted sun behind a layer of mist over black lava with stone trail markers", "caption": "Low light across the lava floor. Small plants are visible in the cracks."}
+    ],
+    "videos": [
+      {"file": "kilauea-caldera-pan", "title": "Across the caldera", "description": "A pan from the white plume across the caldera floor.", "width": 568, "height": 320},
+      {"file": "kilauea-vent-plume", "title": "The plume up close", "description": "A closer view of the white plume against the dark rock.", "width": 568, "height": 320},
+      {"file": "kilauea-caldera-under-clouds", "title": "Clouds over the rim", "description": "A wide view from the rim under low, broken clouds.", "width": 568, "height": 320}
+    ]
+  },
+  "route": {
+    "id": "trip-route",
+    "title": "The Itinerary We Used",
+    "label": "Nine days on two islands",
+    "paragraphs": [
+      "Claude Code and Codex helped my wife and me plan this nine-day trip around China’s National Day holiday. We wanted enough time to get to know each place. The plan gave us one base near Hāpuna on the Big Island, one evening for Maunakea, and a full day for Kīlauea. That structure worked well for us. Here’s how we laid out the route, including the stops we kept as options."
+    ],
+    "stops": [
+      {"place": "Oʻahu first", "detail": "Start in Waikīkī. Pair Diamond Head with Pearl Harbor, then leave a separate day for a garden outing. The plan put Hanauma Bay before the island hop if there was time for a comfortable airport transfer."},
+      {"place": "Four nights near Hāpuna", "detail": "Pick up a car on Hawaiʻi Island and keep the same base on the west side. Give Maunakea its own afternoon and evening, with time for the drive back afterward."},
+      {"place": "A day at Kīlauea", "detail": "Start with the summit overlooks and include Nāhuku, the lava tube, if it’s open and parking allows. Choose between a full Kīlauea Iki hike and the round trip down Chain of Craters Road to Hōlei Sea Arch. The full hike and the coastal drive can each take a substantial part of the day."},
+      {"place": "South coast and return", "detail": "Give Punaluʻu’s black sand, Ka Lae, and Kailua-Kona a separate day. The plan left a final night on Oʻahu so the interisland flight and the flight home fell on separate days."}
+    ],
+    "closing": "The most useful planning work happened before we left. The route included the drives back to Hāpuna and gave us clear alternatives when weather, parking, or energy made the longer option less appealing. We could arrive with time to look around and let the conditions decide how long we stayed.",
+    "links": [
+      {"title": "Park alerts and conditions", "url": "https://www.nps.gov/havo/planyourvisit/conditions.htm"},
+      {"title": "Kīlauea Iki trail", "url": "https://www.nps.gov/havo/planyourvisit/hike_day_kilaueaiki.htm"},
+      {"title": "Chain of Craters Road", "url": "https://www.nps.gov/havo/planyourvisit/ccr_tour.htm"},
+      {"title": "Maunakea access and safety", "url": "https://hilo.hawaii.edu/maunakea/visitor-information/"}
+    ]
+  },
+  "maunakea": {
+    "id": "maunakea",
+    "title": "Above the Clouds on Maunakea",
+    "label": "Field film · Hawaiʻi Island",
+    "opening": "By evening we could see the full cloud deck spread out below us. We’d been lucky with the weather. A thin band of amber light held along the horizon, and the clouds reached so far that I kept thinking of the sea. It’s a strange feeling to look down on something you’re used to seeing overhead.",
+    "film": {"id": "maunakea-film", "file": "maunakea-above-the-clouds", "title": "Maunakea — Above the Clouds", "description": "An edited film by Tianjing Zhang with an original café-style instrumental. The cloud deck at dusk gives way to a night-sky sequence.", "width": 1920, "height": 1080, "duration": "PT54S"},
+    "history_title": "The Making of Maunakea",
+    "paragraphs": [
+      "Hawaiʻi’s trade winds can help produce a view like this. Moist ocean air cools as it rises against the island, forming clouds. Higher up, a layer of warmer, drier air can limit how far those clouds develop. On some days Maunakea’s upper slopes stand above that cloud deck.[33]",
+      "At about 4,207 meters above sea level, Maunakea is Hawaiʻi’s highest summit. It probably began growing at least a million years ago and gained more than 90 percent of its volume during its shield-building stage. As the Pacific Plate carried it farther from the main source of magma, eruptions grew less frequent. The later lavas and cinder cones gave its upper slopes a rougher profile than Mauna Loa’s. The most recent eruptions occurred roughly 4,000 to 6,000 years ago.[34]",
+      "Ice helped shape the mountain too. Ridges of rock debris record repeated advances of glaciers during colder climates. Where lava met glacial ice, it could cool into especially fine-grained basalt. Native Hawaiian toolmakers quarried stone on the mountain for adzes, edge tools used in woodworking. The National Park Service dates quarry activity to around 1000 CE, with more intensive use after 1400.[35][36][37]",
+      "Maunakea is a living sacred place for Native Hawaiians. Trails, shrines, and the quarry record long relationships with the mountain. Kimo Kealiʻi Pihana, a Native Hawaiian cultural practitioner and former Maunakea ranger, describes it as a place of worship and connection that visitors should approach with care.[38][39]",
+      "Modern astronomy took hold in the 1960s. A test dome went up in 1964, and the University of Hawaiʻi’s 2.2-meter telescope began operating in 1970. The dry air and frequent clear skies that draw astronomers also shape the view visitors come for. How the mountain is cared for remains a public question. A state stewardship authority created in 2022 is working with the university through a transition, and the Office of Hawaiian Affairs has called for collaborative stewardship that respects Native Hawaiian cultural practices.[40][41][42]"
+    ]
+  },
+  "sources": [
+    {"id": 33, "title": "Rainfall Atlas of Hawaiʻi and the trade-wind inversion", "publisher": "University of Hawaiʻi at Mānoa", "date": "Reference page", "url": "https://climate.spatial.hawaii.edu/rainfall"},
+    {"id": 34, "title": "Geology and history of Mauna Kea", "publisher": "USGS Hawaiian Volcano Observatory", "date": "Reference page", "url": "https://www.usgs.gov/volcanoes/mauna-kea/science/geology-and-history-mauna-kea"},
+    {"id": 35, "title": "Glaciers existed on Mauna Kea during recent ice ages", "publisher": "USGS", "date": "Reference page", "url": "https://www.usgs.gov/volcanoes/mauna-kea/science/glaciers-existed-mauna-kea-during-recent-ice-ages"},
+    {"id": 36, "title": "Volcano Watch on glaciers and ice-contact lava at Mauna Kea", "publisher": "USGS Hawaiian Volcano Observatory", "date": "Reference article", "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-glaciers-mauna-kea-you-crazy-middle-pacific-yes"},
+    {"id": 37, "title": "Mauna Kea Adz Quarry", "publisher": "National Park Service", "date": "Reference page", "url": "https://www.nps.gov/places/mauna-kea-adz-quarry.htm"},
+    {"id": 38, "title": "Cultural history of Maunakea", "publisher": "UH Hilo Center for Maunakea Stewardship", "date": "Reference page", "url": "https://hilo.hawaii.edu/maunakea/culture/"},
+    {"id": 39, "title": "The White Mountain by Kimo Kealiʻi Pihana", "publisher": "UH Hilo Center for Maunakea Stewardship", "date": "Cultural account", "url": "https://hilo.hawaii.edu/maunakea/culture/the-white-mountain"},
+    {"id": 40, "title": "History of stewardship and astronomy on Maunakea", "publisher": "UH Hilo Center for Maunakea Stewardship", "date": "Reference page", "url": "https://hilo.hawaii.edu/maunakea/stewardship/", "extra": ["https://about.ifa.hawaii.edu/facility/maunakea-telescopes/"]},
+    {"id": 41, "title": "Maunakea stewardship transition and 2026 amendment", "publisher": "State of Hawaiʻi", "date": "2026", "url": "https://data.capitol.hawaii.gov/sessions/session2026/bills/GM1153_.PDF"},
+    {"id": 42, "title": "Office of Hawaiian Affairs statement on collaborative stewardship", "publisher": "Office of Hawaiian Affairs", "date": "Statement", "url": "https://www.oha.org/news/office-of-hawaiian-affairs-withdraws-maunakea-litigation/"}
+  ]
+}

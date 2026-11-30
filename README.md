@@ -46,10 +46,10 @@ python3 -m http.server 8000 --directory site
 
 **Kīlauea: A Volcano That Keeps Rewriting Itself** follows the volcano from its submarine beginnings to lava-built landscapes, shifting magma pathways and summit collapse. It connects geological time with changes that people can observe within a lifetime.
 
-The complete English edition includes the same photographs, sources, interactive cross-section and companion videos as the Chinese edition. Its activity snapshot ends at **October 3, 2026, 08:50 HST**; a preserved bulletin excerpt keeps that historical observation traceable as official updates change.
+The English edition includes the original geological chapters and adds first-person field notes, an itinerary recap, and a Maunakea film and history. The Kīlauea activity snapshot ends at **October 3, 2026, 08:50 HST**. A preserved bulletin excerpt keeps that observation traceable as official updates change.
 
 Primary evidence comes from USGS/HVO, the National Park Service and the listed research abstracts. Dates, calculations, observations and model interpretations remain distinct. Native Hawaiian knowledge is part of the landscape’s history. No field experience, quotations or scientific photographs have been invented.
 
-To rebuild, use the commands above. The content and media metadata live in `data/`; `tools/build.py` produces the static pages in `site/`. The deployment workflow checks the published files before sending them to GitHub Pages.
+To rebuild, use the commands above. The base article data live in `data/`, with the English trip material in `data/field-notes.en.json`. The builder produces the static pages in `site/`. The deployment workflow checks the published files before sending them to GitHub Pages.
 
 Published by [tianjingsteve123](https://github.com/tianjingsteve123).

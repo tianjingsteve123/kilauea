@@ -22,7 +22,7 @@ class Page(HTMLParser):
             self.ids.append(attrs['id'])
         if tag == 'html':
             self.lang = attrs['lang']
-        for key in ['href', 'src']:
+        for key in ['href', 'src', 'poster']:
             if key in attrs:
                 self.links.append(attrs[key])
         if tag == 'img':
@@ -38,12 +38,13 @@ def normal(text):
 for lang, relative in [('zh', 'index.html'), ('en', 'en/index.html')]:
     file = ROOT / 'site' / relative
     report = json.loads((ROOT / f'data/report.{lang}.json').read_text())
+    notes = json.loads((ROOT / 'data/field-notes.en.json').read_text()) if lang == 'en' else None
     page = Page()
     content = file.read_text()
     page.feed(content)
     assert page.lang == ('zh-CN' if lang == 'zh' else 'en')
     assert len(page.ids) == len(set(page.ids)), 'Duplicate IDs break navigation.'
-    for source in report['sources']:
+    for source in report['sources'] + (notes['sources'] if notes else []):
         assert f'source-{source["id"]}' in page.ids
         assert source['url'].startswith('https://')
     text = normal(''.join(page.text))
@@ -63,9 +64,20 @@ for lang, relative in [('zh', 'index.html'), ('en', 'en/index.html')]:
             assert local.exists(), ('Missing local file', target)
             if local.is_dir():
                 assert (local / 'index.html').exists(), ('Missing directory entry', target)
-    assert len(page.images) == 11
+    assert len(page.images) == 11 + (len(notes['visit']['photos']) if notes else 0)
     assert (chr(47) + 'Users' + chr(47)) not in content and 'PENDING' not in content
     if lang == 'en':
+        assert normal(notes['credit']) in text
+        for key in ['visit', 'route', 'maunakea']:
+            note = notes[key]
+            assert note['id'] in page.ids
+            for paragraph in note['paragraphs']:
+                assert normal(paragraph) in text
+        assert notes['maunakea']['film']['id'] in page.ids
+        for clip in notes['visit']['videos'] + [notes['maunakea']['film']]:
+            prefix = '../assets/trip/' + clip['file']
+            for suffix in ('.mp4', '-poster.jpg', '.vtt'):
+                assert prefix + suffix in page.links, ('Missing field video asset', clip['file'], suffix)
         for item in page.text:
             assert not re.search('[\u4e00-\u9fff]', item.replace('中文', '')), ('Untranslated English text', item[:80])
     else:
