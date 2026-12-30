@@ -1,9 +1,9 @@
 {
   "title": "Kīlauea",
   "subtitle": "A Volcano That Keeps Rewriting Itself",
-  "deck": "The stillness we found at Kīlauea opens a longer story of a volcano rising from the seafloor, building land with lava, and losing and rebuilding its summit.",
+  "deck": "On our quiet day at Kīlauea, a pale plume rose above old lava flows. How did a mountain built up from the seafloor lose so much of its summit in one summer?",
   "asof": "Kīlauea activity snapshot · October 3, 2026 (Hawaiʻi time)",
-  "intro": "My wife and I visited Kīlauea during China’s National Day holiday in October 2026. We were disappointed to leave without seeing an eruption. A pale plume rose over dark rock left by earlier lava flows. The same mountain can throw lava high into the air and fall quiet within hours. A lava lake can disappear in days, and the summit can sink hundreds of meters in a summer. The connection between those changes runs beneath the surface, where magma arriving from the mantle can take different routes and changes in pressure can leave the summit without enough support.",
+  "intro": "My wife and I spent a day at Kīlauea during China’s National Day holiday in October 2026. We were disappointed to miss an eruption. A pale plume rose above dark rock where lava had once flowed. Here, lava can shoot high into the air and fall quiet within hours. A lava lake can disappear in days. In a single summer, the summit can sink hundreds of meters. Much depends on where the magma goes after it rises from the mantle and how much pressure remains beneath the summit to hold up the rock.",
   "sections": [
     {
       "id": "times",
@@ -13,8 +13,8 @@
       "image": "youngmap",
       "layout": "map",
       "paragraphs": [
-        "Kīlauea occupies the southeastern part of Hawaiʻi’s Big Island and is still in its main shield-building stage. You can see the history of that growth in its broad slopes, where successive lava flows spread and cooled. At the summit, the great depression records the other process shaping the mountain. The ground sank when the magma storage system below lost enough pressure to support it.[1]",
-        "Three clocks help put those changes in order. Over hundreds of thousands of years, lava built a volcano from the seafloor. Over centuries to millennia, the dominant eruption style shifted. Over hours to months, a single eruption can start and pause, shift to another outlet, or move the summit itself. The quiet on the day of our visit belongs to the shortest of those timescales.",
+        "The broad, gentle slopes of Kīlauea spread across the southeastern part of Hawaiʻi’s Big Island. Lava has flowed out and cooled there, layer upon layer, and the volcano is still in its main shield-building stage. At the top, though, you look down into a great depression. The ground sank when pressure in the magma storage system below fell too low to hold it up.[1]",
+        "Lava took hundreds of thousands of years to build this mountain from the seafloor. Over centuries to millennia, the prevailing style of eruption shifted. Within hours to months, a single eruption can start, pause, find a new outlet or even move the summit. The quiet we experienced belongs to that shortest span of time.",
         "Submarine samples and drill cores reach back toward the beginning. From them, the USGS estimates that Kīlauea’s earliest alkaline basalt erupted about 210,000–280,000 years ago and that the main shield-building stage began about 155,000 years ago. New samples and dating methods can revise those estimates. Individual surfaces we see today can be far younger.[1]",
         "Flows from the past 1,000 years cover about 90% of Kīlauea’s surface. To reconstruct its earlier history, geologists look for older material in cliffs, submerged rocks, drill cores, and ash layers. A broad sweep of black lava can conceal the traces of hundreds of eruptions and long quiet intervals.[1]"
       ],
@@ -80,7 +80,7 @@
         "Footprints, ash layers, oral memory, and later observations each preserve part of the story. Hawaiian traditions about Pele and Hiʻiaka also hold knowledge of the creation of land and changes at the summit. Research suggests that some episodes may echo the long fifteenth-century eruption and the subsequent formation of the caldera. Oral traditions can be read alongside geological evidence while retaining both their cultural meaning and the uncertainties surrounding dates and causes.[1][4][31]",
         "In 1924, observations followed another explosive episode in detail. The Halemaʻumaʻu lava lake drained, magma migrated into the East Rift Zone, and the crater continued to collapse. More than 50 explosions occurred over about two and a half weeks in May. The main USGS explanation is that groundwater met hot rock and made steam. Falling rock briefly blocked the conduit and was expelled as pressure rose. Most of the enlargement came from collapse. Ejected material accounted for an estimated 0.4% of the increase in crater volume.[9]"
       ],
-      "takeaway": "Footprints tie the 1790 eruption to the people who were there. The deposits help researchers test how the explosions happened."
+      "takeaway": "The footprints tell us people were here in 1790. The ash around them helps explain how the explosions happened."
     },
     {
       "id": "1959",
@@ -95,7 +95,7 @@
         "The 1959 eruption also left material that researchers could compare with lava from other centuries. A 2024 study examined inclusions trapped in crystals from Kīlauea Iki in 1959, Kapoho in 1960, and the East Rift Zone in 2018, alongside samples from ancient explosive periods. It found evidence that shallow storage persisted for centuries and that deeper storage locations and volatile conditions changed.[7][10]",
         "At the end of the 1959 eruption, large amounts of magma remained in the summit reservoir. In January 1960, an eruption began at Kapoho on the lower East Rift Zone. The summit subsequently subsided, Halemaʻumaʻu collapsed again, and lava covered the village of Kapoho. From 1969 to 1974, Maunaulu evolved from fissure fountains into sustained overflowing activity, accumulating about 350 million cubic meters of lava. It built a lava shield about 121 meters above the old ground surface and filled nearby older craters. A change in outlet rewrites an entire landscape.[12]"
       ],
-      "takeaway": "The solidified lake at Iki is an eruption record you can walk into."
+      "takeaway": "At Kīlauea Iki you can walk across what was once the surface of a lava lake."
     },
     {
       "id": "puu",
@@ -140,9 +140,9 @@
         "A 2020 study traced a possible chain of events from a localized blockage and pressure buildup near Puʻu ʻŌʻō to magma moving into the flank. Changes in outlets, ground deformation, and collapse then widened the disruption. The authors described the sequence as what the data suggest, with the exact trigger still uncertain.[17]",
         "The mechanism behind the explosions is also being reconsidered. A 2024 study in Nature Geoscience compared seismic, infrasound, and radar observations with numerical simulations for 12 explosions in May 2018. Its findings support a collapse-driven mechanism: rock at the top of the reservoir suddenly dropped, compressing hot magmatic gas and rock debris beneath it and forcing them out through a conduit—much as stepping on the air bladder of a stomp rocket forces its contents outward.[18]",
         "Several mechanisms can produce explosions at Kīlauea. Magmatic gas can expand, external water can meet magma or hot rock, and collapse can generate pressure pulses. The cause of the 1790 explosions remains open. The evidence for 1924 and 2018 supports different explanations for events that can look alike.[8][9][18]",
-        "That is why forecasts have to follow changes in the system itself. An outlet used for years can shift within days. Once a new conduit opens, even the familiar relationship between reservoir pressure and lava-lake level can change."
+        "Magma can abandon an outlet it has used for years in a matter of days. A new conduit can even change the relationship between reservoir pressure and the height of the lava lake. Forecasters have to keep checking whether the signals they rely on still mean what they used to."
       ],
-      "takeaway": "Magma drainage triggers collapse; collapse can, in turn, change pressure and the rate of lava discharge."
+      "takeaway": "As magma drains away, the summit can sink. The sinking rock can then change the pressure and the rate at which lava flows out."
     },
     {
       "id": "water",
@@ -200,13 +200,13 @@
       "image": "tube",
       "layout": "field",
       "paragraphs": [
-        "In Hawaiʻi Volcanoes National Park, a useful sequence of observation begins at the summit. Look at the broad depression of Kaluapele and the active area of Halemaʻumaʻu, then distinguish the crater walls, faults, and lava added later. From here, asking which parts sank and which were filled again often reveals more about the volcano than searching for a red point of light.[1][16][21]",
+        "At Hawaiʻi Volcanoes National Park, try starting at the summit. Take in the outline of Kaluapele and the active area of Halemaʻumaʻu. Then trace the crater walls and faults and look for the lava that flowed in later. Which parts sank? Which filled back in? You can see a great deal even on a day when there’s no red glow.[1][16][21]",
         "At Kīlauea Iki, read the open black ground as the solidified lava lake of 1959. Look at the Puʻupuaʻi cinder cone and the location of the former vent, and distinguish fountain deposits from lava accumulated within the lake. The landscape displays both the process of lava erupting and the place where that lava finally came to rest.[10][11]",
         "At Nāhuku, pay attention to the tube’s ceiling, walls, and interior shape. How did the lava that once flowed here form a crust, retain heat, and keep moving? Why did it leave a hollow passage when it drained away? Its age of about 500 years points to a building phase that precedes modern photographs.[14]",
         "Around Maunaulu, the 1969–1974 flow field, tree molds left where lava hardened around trunks and the trees burned away, and Maunaulu’s low shield and former vents help reveal what happened when lava met the existing forest. The cliffs of the south flank show change on another scale: faults and gravity are also slowly reshaping this broad, gentle volcano.[6][12]",
         "These are suggestions for reading landforms; open areas and trail conditions must be checked against the NPS notices for that day. The traditions of Pele do more than add a story to a visitor attraction. For many Native Hawaiians, this is living land with historical relationships. Understanding the volcano’s physical processes and respecting those relationships can be part of the same act of observation.[4]"
       ],
-      "takeaway": "A walk can cross centuries; a crater can hold several eras."
+      "takeaway": "A short walk can take you across lava flows laid down centuries apart."
     },
     {
       "id": "future",
@@ -215,12 +215,12 @@
       "kicker": "WHAT WE CAN AND CANNOT KNOW",
       "layout": "future",
       "paragraphs": [
-        "Kīlauea’s record points to more shifts in the routes magma takes, more lava accumulating, and more changes at the summit. It also shows whole centuries when explosive activity predominated. The patterns are well established, while the dates and course of future events remain open.[1][7][26]",
+        "The geological record gives us good reason to expect magma to change course again, more lava to accumulate and the summit to change shape. It also records centuries when explosive activity predominated. It tells us little about which of those changes we’ll see in any given year.[1][7][26]",
         "Monitoring follows the magma supplied at depth, pressure in shallow reservoirs, intrusions in the rift zones, and changes in stress on the south flank. Gases and groundwater can matter in different ways from one event to the next. The signals can be out of step. New magma can remain underground, and pressure can persist during an eruption.[5][25]",
         "Scientists are still working out the exact shape and connections of the storage regions and what powered some of the ancient explosions. Studies of collapse in 2018 and volatiles in 2024 show how new observations can change a familiar explanation. The unanswered questions are part of why the work of monitoring continues.[7][8][18]",
-        "On our visit, a pale plume and dark rock were the visible parts of a much longer history. The young lava surface covers a volcano built over hundreds of thousands of years. The crater records changes spread over centuries, as well as collapses that can reshape the summit in a summer. Both will look different again in time."
+        "I think back to the pale plume and the dark rock we saw that day. Under that young surface is a mountain that took hundreds of thousands of years to grow. The crater holds traces of changes spread over centuries. Yet a single summer of collapses can redraw its rim."
       ],
-      "takeaway": "Understanding the conditions for change matters more than assigning a date to the next eruption."
+      "takeaway": "Even when the timing of the next eruption is uncertain, we can track changes in pressure and follow the movement of magma."
     }
   ],
   "sources": [
